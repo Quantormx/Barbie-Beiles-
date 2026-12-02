@@ -42,6 +42,35 @@
       "dest": "/demotgm/index.html"
     },
     {
+      "src": "/cosmos",
+      "status": 308,
+      "headers": {
+        "Location": "/cosmos/"
+      }
+    },
+    {
+      "src": "/cosmos/",
+      "dest": "/cosmos/index.html"
+    },
+    {
+      "src": "/cosmos/cuenta.html",
+      "headers": {
+        "Cache-Control": "no-store",
+        "Referrer-Policy": "no-referrer"
+      },
+      "continue": true
+    },
+    {
+      "src": "/cosmos/assets/((?:fonts/)?[A-Za-z0-9_.-]+\\.(?:svg|webp|png|ttf|woff|otf))",
+      "dest": "https://auro-momento-demo.the-bro-medi-4874.chatgpt.site/assets/$1",
+      "transforms": [
+        {"type":"request.headers","op":"delete","target":{"key":"cookie"}},
+        {"type":"request.headers","op":"delete","target":{"key":"authorization"}},
+        {"type":"request.headers","op":"delete","target":{"key":"referer"}},
+        {"type":"response.headers","op":"delete","target":{"key":"set-cookie"}}
+      ]
+    },
+    {
       "handle": "filesystem"
     }
   ]

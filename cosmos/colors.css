@@ -1,0 +1,85 @@
+/* Approved blue pigment / red palette. Paint properties only; layout stays unchanged. */
+:root{
+ --bg:#072d59;--panel:#072d59;--wine:#072d59;--ink:#072d59;
+ --cream:#fff;--muted:#dbf2fcb3;--line:#dbf2fc24;--orange:#ff4438;
+ --blue-pigment:url('assets/cosmos-painted-blue.webp');
+}
+body{
+ background-color:#072d59;
+ background-image:var(--blue-pigment);
+ background-position:center top;
+ background-size:cover;
+ background-attachment:fixed;
+}
+.sidebar{
+ background-color:#072d59;
+ background-image:linear-gradient(#072d590d,#072d591a),var(--blue-pigment);
+ background-size:auto 100%;
+ background-position:left center;
+}
+.topbar{background-color:#072d592b}
+.drawer,.sheet,.player-dialog,.affirmation-modal{
+ background-color:#072d59;
+ background-image:linear-gradient(#072d5926,#072d5926),var(--blue-pigment);
+ background-size:cover;
+ background-position:center;
+}
+.weekly-card,.audio-feature,.audio-menu .audio-feature{
+ background-color:#072d59;
+ background-image:linear-gradient(#072d591a,#072d591a),var(--blue-pigment);
+ background-position:right bottom;
+ background-size:cover;
+}
+.intention-card,.journal-intro,.saved-card{
+ background-color:#dbf2fc;
+ background-image:linear-gradient(#dbf2fcef,#dbf2fcef),var(--blue-pigment);
+ background-size:cover;
+ background-position:center;
+ color:#072d59;
+ border-color:#dbf2fc;
+}
+.intention-card .text-link{border-color:#072d592b}
+.intention-card :is(.eyebrow,p),.journal-intro :is(.eyebrow,p){color:#072d59cc}
+.intention-card .text-link svg{color:#d72f38}
+.intention-orbit{color:#d72f38}
+.paper,.paper:before{background-color:#dbf2fc;color:#072d59}
+.saved-card .icon-btn{background-color:#dbf2fc;color:#072d59}
+.audio-explore,.journal-editor,.settings-block{
+ background-color:#072d59;
+ background-image:linear-gradient(#072d5966,#072d5966),var(--blue-pigment);
+ background-size:cover;
+ background-position:center;
+}
+.audio-explore .category,.category,.step,.step:first-child,.step-full{
+ background-color:#072d59b3;
+ border-color:#dbf2fc30;
+}
+.step:first-child,.step.complete,.step-full.complete{border-color:#ff443870}
+.audio-explore .category[data-category=favorites]{border-color:#ff443870}
+.category:hover,.audio-explore .category:hover,.audio-explore .category:focus-visible,.step:hover{background-color:#dbf2fc0d}
+.mini-player,.mobile-nav{background-color:#031e38f5}
+.mini-player .icon-btn,.icon-btn,.btn,.btn.dark,.btn.outline,.round-play,.main-play,.player-options button{
+ background-color:#072d5966;
+}
+.mini-player .mini-toggle,.round-play,.main-play{
+ box-shadow:inset 0 0 18px #dbf2fc08,0 0 22px #031e3815;
+}
+.round-play:hover,.main-play:hover{background-color:#dbf2fc0d;box-shadow:0 0 25px #dbf2fc12}
+.player-dialog.is-playing .main-play{box-shadow:0 0 35px #dbf2fc12,inset 0 0 15px #dbf2fc0d}
+.player-dialog:before{background:radial-gradient(ellipse,#dbf2fc0a 0,#dbf2fc03 38%,transparent 68%)}
+.week .today b{
+ background-color:#ff4438;
+ background-image:repeating-linear-gradient(112deg,#ffffff0b 0 1px,transparent 1px 3px),repeating-linear-gradient(24deg,#072d5909 0 1px,transparent 1px 4px);
+ color:#031e38;
+}
+.nav-item.active{background-color:#ff44380b;border-color:#ff443880}
+.mobile-nav .nav-item.active{background-color:transparent}
+.search,.audio-search-form .search,.text-input,input[type=time],.tab,.tab.active{background-color:#031e38b3}
+.hero-top .icon-btn,.hero-actions .icon-btn{background-color:#031e3888}
+.audio-row .icon-btn,.audio-row-cover{background-color:#031e3880}
+.audio-help,.audio-explore,.audio-explore .category,.audio-playlist .audio-row{border-color:#dbf2fc30}
+.audio-menu-heading .eyebrow,.audio-feature .eyebrow,.weekly-card .eyebrow,.page-heading .eyebrow,.player-details>.eyebrow,.sheet .eyebrow{color:#ff6256}
+.sidebar-bottom em,.step-number,.big-number,.step-progress>span:last-child,.step-progress .text-link,.daily-note .eyebrow{color:#ff6256}
+.mini-open small,.weekly-meta,.audio-duration,.category-count,.fine,.muted{color:#dbf2fcb3}
+.toast{background-color:#031e38}
+dialog::backdrop{background-color:#031e38bb}
