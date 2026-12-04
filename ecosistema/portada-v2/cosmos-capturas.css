@@ -1,0 +1,20 @@
+@font-face{font-family:CosmosDolce;src:url('/ecosistema/portada-v2/assets/cosmos-dolce-vita.woff') format('woff');font-weight:400;font-style:normal;font-display:swap}
+.cos-real{--cos-base:#031c31;--cos-soft:#d8eaf5;--cos-accent:#ff9d7f;background:radial-gradient(ellipse at 66% 31%,#123f61 0%,#082a44 36%,#031c31 77%);color:#fff;padding:clamp(58px,7vw,110px) 0}
+.cos-real .cos-inner{width:min(91%,1460px);display:grid;grid-template-columns:minmax(245px,.7fr) minmax(0,1.48fr);align-items:center;gap:clamp(25px,5vw,80px);margin:0 auto}
+.cos-real .cos-copy{min-width:0}
+.cos-real .cos-label{display:flex;align-items:center;gap:.65rem;margin:0 0 1.35rem;color:var(--cos-soft);font:700 .68rem/1.35 Arial,sans-serif;letter-spacing:.17em;text-transform:uppercase}
+.cos-real .cos-label:before{content:"";display:block;width:22px;height:1px;background:var(--cos-accent)}
+.cos-real h1,.cos-real h2{font:400 clamp(3.3rem,7vw,7.3rem)/.88 CosmosDolce,Arial,sans-serif;margin:0 0 .27em;color:white;letter-spacing:.035em}
+.cos-real .cos-headline{margin:0 0 .65em;color:var(--cos-accent);font:400 clamp(1.55rem,3.1vw,3rem)/1 CosmosDolce,Arial,sans-serif;letter-spacing:.04em}
+.cos-real .cos-text{margin:0 0 1.55rem;color:var(--cos-soft);font:400 clamp(.98rem,1.35vw,1.13rem)/1.55 Arial,sans-serif;max-width:31ch}
+.cos-real .cos-cta{display:inline-flex;align-items:center;gap:.65rem;min-height:46px;border-radius:99px;padding:0 .95rem;color:#031c31;background:#e5f3fa;font:700 .81rem/1.2 Arial,sans-serif;text-decoration:none}
+.cos-real .cos-cta:hover{background:#fff}
+.cos-real .cos-cta:focus-visible{outline:3px solid var(--cos-accent);outline-offset:4px}
+.cos-real .cos-gallery{min-width:0;display:grid;grid-template-columns:minmax(0,1.46fr) minmax(0,1fr);align-items:end;gap:clamp(12px,1.6vw,25px);margin:0}
+.cos-real .cos-view{min-width:0;margin:0}
+.cos-real .cos-view img{display:block;width:100%;height:auto;border:1px solid #b0d9f044;border-radius:clamp(10px,1.4vw,19px);box-shadow:0 25px 60px #0005;background:#082a44}
+.cos-real .cos-view figcaption{display:flex;align-items:center;gap:.56rem;margin:.78rem 0 0;color:var(--cos-soft);font:700 clamp(.59rem,.83vw,.72rem)/1.45 Arial,sans-serif;letter-spacing:.11em;text-transform:uppercase}
+.cos-real .cos-view figcaption span{color:var(--cos-accent);font-variant-numeric:tabular-nums}
+.cos-real.cos-detail .cos-inner{width:min(91%,1330px)}
+@media(max-width:860px){.cos-real .cos-inner{grid-template-columns:1fr;gap:30px}.cos-real .cos-gallery{width:100%}.cos-real .cos-copy{max-width:460px}}
+@media(max-width:535px){.cos-real{padding:48px 0 52px}.cos-real .cos-inner,.cos-real.cos-detail .cos-inner{width:calc(100% - 38px)}.cos-real .cos-gallery{grid-template-columns:1fr;gap:24px}.cos-real .cos-view:nth-child(2){width:min(100%,355px);justify-self:center}.cos-real .cos-view figcaption{font-size:.66rem}}
