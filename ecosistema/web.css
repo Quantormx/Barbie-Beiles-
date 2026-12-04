@@ -28,3 +28,12 @@ body{background:linear-gradient(180deg,#fff 0%,#fff 55%,#fbf8fe 100%)}
 .phone{background:linear-gradient(145deg,#f4eaff,#d4bde9);color:#432663;box-shadow:0 0 55px #a97ad859}
 .phone span{background:#f9f3ff}
 a:focus-visible,summary:focus-visible{outline-color:#7949ac}
+
+/* Supporting pages use the same principal lila and upright lettering. */
+:root{--paper:#fff;--ink:#242426;--soft:#514961;--wine:#573995;--rose:#f4f0fa;--line:#e2d9ef}
+.hero h1 em,.phone strong{font-style:normal;font-family:system-ui,sans-serif;font-weight:750}
+.hero figure,.feature,.note{background:radial-gradient(at 50% 20%,#fff 0,#f4f0fa 65%,#eae2f5 100%)}
+.button{background:#7245c7}
+.button.light{background:#eae2f5;color:#302342}
+.cosmos{background:radial-gradient(ellipse at 78% 56%,#655183 0%,#4d376b 44%,#2c2144 94%)}
+.phone{background:linear-gradient(145deg,#fff,#eae2f5 42%,#bda3d4);color:#302342}
