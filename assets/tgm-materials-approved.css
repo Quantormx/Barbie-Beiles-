@@ -2,14 +2,14 @@
 .tgm-final-includes .tgm-final-materials-visual{
   width:min(100%,760px)!important;
   max-width:760px!important;
-  aspect-ratio:1/1!important;
+  aspect-ratio:1200/1013!important;
   margin:34px auto 50px!important;
   padding:0!important;
   overflow:hidden!important;
   border:1px solid rgba(255,255,255,.94)!important;
   border-radius:28px!important;
-  background:#f7e5e0!important;
-  box-shadow:0 26px 72px rgba(91,18,49,.16)!important;
+  background:radial-gradient(ellipse at 50% 26%,#FFFFFF 0%,#F6F0FF 54%,#E9DCFF 100%)!important;
+  box-shadow:0 26px 72px rgba(54,16,110,.16)!important;
 }
 .tgm-final-includes .tgm-final-materials-visual img{
   display:block!important;
