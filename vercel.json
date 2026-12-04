@@ -2,6 +2,30 @@
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "routes": [
     {
+      "src": "/",
+      "dest": "/ecosistema/index.html"
+    },
+    {
+      "src": "/tienda/?",
+      "dest": "/ecosistema/tienda.html"
+    },
+    {
+      "src": "/experiencias/?",
+      "dest": "/ecosistema/experiencias.html"
+    },
+    {
+      "src": "/sobre-barbara/?",
+      "dest": "/ecosistema/sobre-barbara.html"
+    },
+    {
+      "src": "/cosmos-app/?",
+      "dest": "/ecosistema/cosmos-app.html"
+    },
+    {
+      "src": "/el-alquimista/?",
+      "dest": "/index.html"
+    },
+    {
       "src": "/masterclass/gracias",
       "dest": "/masterclass/gracias/index.html"
     },
