@@ -10,3 +10,21 @@ h1,h2,h3,p{margin-top:0}h1,h2,h3{line-height:1.1;letter-spacing:-.046em}h1{font-
 .button{display:inline-flex;justify-content:center;align-items:center;gap:.65rem;min-height:46px;padding:.65rem 1.05rem;background:var(--wine);color:white;font-weight:750;text-decoration:none;border-radius:999px;font-size:.94rem}.button:hover{filter:brightness(.91)}.button.light{background:var(--rose);color:#311421}
 .section{padding-block:clamp(2.7rem,6vw,5rem)}.section.flush{padding-top:0}.intro{padding-bottom:clamp(1.7rem,4vw,3.3rem)}.three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem;margin-top:1.5rem}.tile{padding:1.35rem;border:1px solid var(--line);border-radius:.48rem;display:flex;flex-direction:column}.tile p:not(.label){color:var(--soft);margin-bottom:1.2rem}.tile .inline{margin-top:auto}.inline{font-weight:750;text-underline-offset:4px}.cosmos{background:#2a1926;color:var(--paper)}.cosmos .label,.cosmos h1 em{color:#f1b8cf}.cosmos p:not(.label){max-width:32rem;color:#f2dfe7}.phone{justify-self:center;width:190px;aspect-ratio:5/8;border:6px solid #100b10;border-radius:2rem;background:linear-gradient(145deg,#f5dbe0,#f0b1c8);padding:2rem .8rem;text-align:center;color:#421a30;box-shadow:0 0 65px #d66a9c43;display:grid;align-content:center;gap:1rem}.phone div,.phone span{font-size:.67rem;font-weight:800;letter-spacing:.13em}.phone strong{font:italic 1.65rem/1.16 Georgia,serif}.phone span{padding:.55rem .2rem;background:#fae6ee;border-radius:.45rem}.phone.full{width:min(235px,90%)}.feature,.note{padding:clamp(1rem,3vw,2.1rem);background:#eededf;border-radius:.55rem}.feature img{width:100%;border-radius:.35rem}.note{margin-top:2rem}.note h2{font-size:clamp(1.65rem,3vw,2.5rem)}.about{border-bottom:1px solid var(--line)}.footer{padding-block:1.6rem;display:flex;justify-content:space-between;align-items:center;gap:1rem;border-top:1px solid var(--line)}.footer nav{font-size:.9rem}
 @media(max-width:740px){.shell{width:calc(100% - 2rem)}.main-nav,.desktop-cta{display:none}.mobile-nav{display:block}.mobile-nav summary{cursor:pointer;color:var(--wine);font-weight:750;padding:.5rem;min-height:44px}.mobile-nav[open] nav{position:absolute;right:1rem;top:calc(100% + .3rem);z-index:2;background:var(--paper);padding:.5rem 1rem;border:1px solid var(--line);border-radius:.4rem;display:grid;min-width:200px;box-shadow:0 6px 14px #3c26342b}.mobile-nav nav a{display:flex;align-items:center;min-height:44px;text-underline-offset:3px}.hero,.split,.feature,.three{grid-template-columns:1fr;gap:1.25rem}.hero figure{justify-self:stretch;max-width:none}.hero img{max-height:410px;aspect-ratio:5/4}.footer{align-items:flex-start;flex-wrap:wrap}.phone{width:145px}.phone strong{font-size:1.35rem}.hero h1{font-size:clamp(2.65rem,9vw,4.6rem)}}
+
+/* Shared palette for the ecosystem pages: Shop, Experiences, About, and Cosmos promotion. */
+:root{--paper:#fff;--ink:#241830;--soft:#564969;--wine:#54327c;--rose:#f3ebfa;--line:#dbcfe8}
+body{background:linear-gradient(180deg,#fff 0%,#fff 55%,#fbf8fe 100%)}
+.header{background:#fff}
+.intro{position:relative}
+.label{color:#5d3889}
+.hero figure{background:radial-gradient(ellipse at 74% 86%,#d0b6ea,#f7f2fb 75%);border-radius:.55rem}
+.button{background:linear-gradient(120deg,#4e2878,#6e409f);color:#fff}
+.button.light{background:linear-gradient(130deg,#f2e8ff,#dfcef5);color:#34204e}
+.feature,.note{background:radial-gradient(ellipse at 16% 12%,#fff 0%,#f6f0fb 55%,#ece2f5 100%)}
+.tile{background:linear-gradient(150deg,#fff,#faf6fd)}
+.cosmos{background:radial-gradient(ellipse at 78% 56%,#654587 0%,#392556 44%,#29183e 94%)}
+.cosmos .label,.cosmos h1 em{color:#e8d4ff}
+.cosmos p:not(.label){color:#f3eaff}
+.phone{background:linear-gradient(145deg,#f4eaff,#d4bde9);color:#432663;box-shadow:0 0 55px #a97ad859}
+.phone span{background:#f9f3ff}
+a:focus-visible,summary:focus-visible{outline-color:#7949ac}
