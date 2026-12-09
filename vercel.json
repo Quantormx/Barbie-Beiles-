@@ -2,6 +2,10 @@
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "routes": [
     {
+      "src": "/(?:source-material|scripts|tests)(?:/.*)?",
+      "status": 404
+    },
+    {
       "src": "/universo-delulu/?",
       "dest": "/ecosistema/tienda.html"
     },
