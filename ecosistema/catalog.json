@@ -1,0 +1,145 @@
+[
+  {
+    "slug": "identity-reset",
+    "name": "Identity Reset",
+    "price": null,
+    "currency": "USD",
+    "kind": "product",
+    "url": "/universo-delulu/identity-reset",
+    "status": "available",
+    "art": "identity",
+    "format": "Workbook · 7 días"
+  },
+  {
+    "slug": "the-art-of-detachment",
+    "name": "The Art of Detachment",
+    "price": null,
+    "currency": "USD",
+    "kind": "product",
+    "url": "/universo-delulu/the-art-of-detachment",
+    "status": "available",
+    "art": "detachment",
+    "format": "Workbook y visualizaciones"
+  },
+  {
+    "slug": "money-rewire",
+    "name": "Money Rewire",
+    "price": null,
+    "currency": "USD",
+    "kind": "product",
+    "url": "/universo-delulu/money-rewire",
+    "status": "available",
+    "art": "money",
+    "format": "Audios y ejercicios"
+  },
+  {
+    "slug": "magnetic-confidence",
+    "name": "Magnetic Confidence",
+    "price": null,
+    "currency": "USD",
+    "kind": "product",
+    "url": "/universo-delulu/magnetic-confidence",
+    "status": "available",
+    "art": "confidence",
+    "format": "Audios y autoconcepto"
+  },
+  {
+    "slug": "manifestation-planner",
+    "name": "Manifestation Planner",
+    "price": null,
+    "currency": "USD",
+    "kind": "product",
+    "url": "/universo-delulu/manifestation-planner",
+    "status": "available",
+    "art": "planner",
+    "format": "Agenda digital"
+  },
+  {
+    "slug": "the-morning-ritual",
+    "name": "The Morning Ritual",
+    "price": null,
+    "currency": "USD",
+    "kind": "product",
+    "url": "/universo-delulu/the-morning-ritual",
+    "status": "available",
+    "art": "morning",
+    "format": "Meditación y journaling"
+  },
+  {
+    "slug": "the-night-reset",
+    "name": "The Night Reset",
+    "price": null,
+    "currency": "USD",
+    "kind": "product",
+    "url": "/universo-delulu/the-night-reset",
+    "status": "available",
+    "art": "night",
+    "format": "Audios nocturnos"
+  },
+  {
+    "slug": "the-vision-board-method",
+    "name": "The Vision Board Method",
+    "price": null,
+    "currency": "USD",
+    "kind": "product",
+    "url": "/universo-delulu/the-vision-board-method",
+    "status": "available",
+    "art": "vision",
+    "format": "Taller grabado y plantillas"
+  },
+  {
+    "slug": "higher-self-journal",
+    "name": "Higher Self Journal",
+    "price": null,
+    "currency": "USD",
+    "kind": "product",
+    "url": "/universo-delulu/higher-self-journal",
+    "status": "available",
+    "art": "journal",
+    "format": "Journal de mañana y noche"
+  },
+  {
+    "slug": "rich-girl-mindset",
+    "name": "Rich Girl Mindset",
+    "price": null,
+    "currency": "USD",
+    "kind": "product",
+    "url": "/universo-delulu/rich-girl-mindset",
+    "status": "available",
+    "art": "rich",
+    "format": "Curso de mentalidad y dinero"
+  },
+  {
+    "slug": "el-alquimista",
+    "name": "El Alquimista",
+    "price": 37,
+    "currency": "USD",
+    "kind": "product",
+    "url": "/universo-delulu/el-alquimista",
+    "status": "available",
+    "art": "alquimista",
+    "format": "Programa · 21 días"
+  },
+  {
+    "slug": "mentoria-privada",
+    "name": "Mentoría privada 1:1",
+    "price": null,
+    "currency": "USD",
+    "kind": "service",
+    "url": "/universo-delulu/mentoria-privada",
+    "status": "available",
+    "art": "identity",
+    "format": "Acompañamiento personal"
+  },
+  {
+    "slug": "identity-intensive",
+    "name": "Identity Intensive",
+    "price": 289,
+    "currency": "USD",
+    "kind": "service",
+    "url": "/universo-delulu/identity-intensive",
+    "status": "available",
+    "art": "identity",
+    "format": "Sesión de 2 horas · Grabación incluida"
+  }
+]

@@ -1,0 +1,655 @@
+{
+  "brand": "Universo Delulu",
+  "products": [
+    {
+      "slug": "identity-reset",
+      "name": "Identity Reset",
+      "eyebrow": "Vuelve a elegir quién quieres ser.",
+      "lead": "¿Cuándo fue la última vez que elegiste lo que piensas de ti? Quizá llevas años presentándote como «la que siempre tiene un plan» y hoy hasta te da pena admitir que quieres otra vida. En este workbook de siete días revisas qué aprendiste a ser, qué quieres conservar y qué estás lista para dejar atrás. Terminas con tu identidad elegida por escrito y una decisión concreta para empezar a vivirla.",
+      "expandedBody": [
+        "A veces tu vida cambia antes de que cambie la forma en que te describes. Sigues tomando decisiones desde una versión de ti que resolvió mucho, pero que quizá ya no representa lo que quieres construir.",
+        "Identity Reset te propone dedicar siete días a mirar esa historia con atención. Pones en palabras qué quieres conservar, qué estás lista para soltar y cómo se vería una decisión tomada desde tu identidad elegida."
+      ],
+      "intendedAudience": [
+        "Te cuesta reconocer qué deseas hoy, más allá del plan que hiciste hace años.",
+        "Sientes que algunas etiquetas sobre ti se han convertido en límites.",
+        "Quieres empezar una etapa con una dirección que hayas elegido tú."
+      ],
+      "queTrabajas": [
+        "La historia que repites cuando te presentas y explicas tus decisiones.",
+        "Las cualidades y creencias que quieres conservar o dejar atrás.",
+        "Una identidad elegida y su primera expresión en una decisión concreta."
+      ],
+      "incluye": [
+        "Workbook de siete días."
+      ],
+      "howToUse": [
+        "Recorre el workbook durante sus siete días de trabajo.",
+        "Escribe tus respuestas pensando en tu vida actual y en lo que quieres construir.",
+        "Cierra con tu identidad elegida por escrito y una decisión para practicarla."
+      ],
+      "cta": {
+        "label": "Quiero mi Identity Reset",
+        "type": "purchase"
+      },
+      "faqs": [
+        {
+          "question": "¿Cuánto dura el recorrido?",
+          "answer": "El workbook propone un recorrido de siete días."
+        },
+        {
+          "question": "¿Qué voy a trabajar?",
+          "answer": "La historia que cuentas de ti, lo que quieres conservar y la identidad desde la que deseas tomar tus próximas decisiones."
+        },
+        {
+          "question": "¿Con qué cierro el workbook?",
+          "answer": "Con tu identidad elegida por escrito y una decisión concreta para empezar a vivirla."
+        }
+      ],
+      "kind": "product",
+      "price": null,
+      "currency": null
+    },
+    {
+      "slug": "the-art-of-detachment",
+      "name": "The Art of Detachment",
+      "eyebrow": "Haz espacio para tu vida mientras algo se resuelve.",
+      "lead": "Te invitan a salir el viernes y dejas la noche libre por si esa persona te escribe. Lo que duele es darte cuenta de todo lo que pones en pausa mientras esperas que alguien más decida. Con el workbook y las visualizaciones practicas el arte del desapego: reconocer qué estás intentando controlar y recuperar la libertad de hacer tus planes, incluso cuando el resultado te importa.",
+      "expandedBody": [
+        "Cuando una respuesta ocupa toda tu atención, hasta tus propios planes pueden quedarse esperando. El desapego se practica en esos momentos pequeños: lo que revisas una y otra vez, lo que pospones y lo que intentas asegurar.",
+        "Este workbook y sus visualizaciones te ayudan a reconocer dónde estás colocando tu energía y a elegir qué hacer con lo que sí está en tus manos. Puedes seguir deseando algo y, al mismo tiempo, volver a participar en tu propia vida."
+      ],
+      "intendedAudience": [
+        "Te descubres pendiente de una respuesta, una persona o un resultado.",
+        "Pospones planes propios mientras esperas que algo externo se defina.",
+        "Quieres practicar una relación más libre con aquello que deseas."
+      ],
+      "queTrabajas": [
+        "Los momentos en que intentas controlar un resultado.",
+        "Las decisiones y los planes que has dejado en pausa.",
+        "Tu capacidad de actuar aunque una respuesta siga pendiente."
+      ],
+      "incluye": [
+        "Workbook.",
+        "Visualizaciones."
+      ],
+      "howToUse": [
+        "Elige una situación concreta que esté ocupando tu atención.",
+        "Usa el workbook y las visualizaciones para observar qué intentas controlar.",
+        "Retoma un plan o una decisión que dependa de ti."
+      ],
+      "cta": {
+        "label": "Quiero practicar el desapego",
+        "type": "purchase"
+      },
+      "faqs": [
+        {
+          "question": "¿Con qué tipo de situaciones puedo trabajarlo?",
+          "answer": "Con una respuesta, una relación o un resultado que te importe y alrededor del cual notes que estás poniendo tu vida en pausa."
+        },
+        {
+          "question": "¿Qué incluye?",
+          "answer": "Un workbook y visualizaciones para practicar el desapego."
+        },
+        {
+          "question": "¿Tengo que dejar de querer eso que deseo?",
+          "answer": "El trabajo parte de que el resultado puede seguir importándote. La práctica consiste en recuperar libertad para hacer tus planes mientras se resuelve."
+        }
+      ],
+      "kind": "product",
+      "price": null,
+      "currency": null
+    },
+    {
+      "slug": "money-rewire",
+      "name": "Money Rewire",
+      "eyebrow": "Observa las ideas que llevas a tus decisiones de dinero.",
+      "lead": "Tal vez cada vez que imaginas ganar más, lo primero que piensas es «entonces tendría que trabajar más horas». Con audios y ejercicios identificas de dónde viene esa idea y eliges una nueva creencia sobre las formas en que puedes generar o recibir dinero.",
+      "expandedBody": [
+        "Hay frases sobre el dinero que escuchaste tantas veces que hoy aparecen como una respuesta automática. Antes de explorar una posibilidad, quizá ya decidiste cuánto esfuerzo tendría que costarte o qué opciones están fuera de tu alcance.",
+        "Money Rewire reúne audios y ejercicios para reconocer esas ideas, mirar de dónde vienen y elegir cuáles quieres seguir llevando contigo. El trabajo empieza por tu manera de interpretar las posibilidades de generar y recibir dinero."
+      ],
+      "intendedAudience": [
+        "Relacionas ganar más con trabajar cada vez más horas.",
+        "Identificas frases sobre el dinero que aprendiste en tu entorno.",
+        "Quieres revisar esas creencias antes de llevarlas a tu siguiente decisión."
+      ],
+      "queTrabajas": [
+        "Las ideas aprendidas sobre generar y recibir dinero.",
+        "El origen de las creencias que aparecen en tus decisiones.",
+        "La elección de una nueva creencia que quieras practicar."
+      ],
+      "incluye": [
+        "Audios.",
+        "Ejercicios sobre creencias relacionadas con el dinero."
+      ],
+      "howToUse": [
+        "Parte de una idea sobre el dinero que reconozcas en tu vida cotidiana.",
+        "Trabájala con los audios y ejercicios para explorar su origen.",
+        "Escribe qué creencia quieres llevar a tus próximas decisiones."
+      ],
+      "cta": {
+        "label": "Quiero explorar Money Rewire",
+        "type": "purchase"
+      },
+      "faqs": [
+        {
+          "question": "¿En qué se enfoca Money Rewire?",
+          "answer": "En reconocer las ideas sobre el dinero que aprendiste y elegir cuáles quieres conservar."
+        },
+        {
+          "question": "¿Qué materiales incluye?",
+          "answer": "Audios y ejercicios para trabajar tus creencias sobre generar y recibir dinero."
+        },
+        {
+          "question": "¿Necesito tener un negocio para hacerlo?",
+          "answer": "Puedes partir de tus propias ideas sobre el dinero. El ejemplo del programa se centra en cómo interpretas las posibilidades de generar o recibirlo."
+        }
+      ],
+      "kind": "product",
+      "price": null,
+      "currency": null
+    },
+    {
+      "slug": "magnetic-confidence",
+      "name": "Magnetic Confidence",
+      "eyebrow": "Dale espacio a lo que quieres decir.",
+      "lead": "Grabaste el video donde presentas tu trabajo. Te gustaba hasta que imaginaste a una conocida viéndolo. Lo borraste, y esa semana nadie se enteró de lo que ofrecías. Con audios y ejercicios de autoconcepto trabajas ese miedo a ser vista y practicas sostener lo que quieres decir, aun cuando te sientas expuesta.",
+      "expandedBody": [
+        "Tienes algo que compartir y te gusta cómo suena, hasta que imaginas quién podría verlo. Entonces corriges de más, lo guardas o decides que mejor será otro día. El miedo a ser vista puede aparecer incluso cuando conoces bien tu trabajo.",
+        "Con audios y ejercicios de autoconcepto, Magnetic Confidence te invita a mirar qué crees de ti en esos momentos y a practicar cómo sostener tu mensaje. La práctica se lleva a situaciones reales en las que quieres mostrarte, hablar o presentar lo que haces."
+      ],
+      "intendedAudience": [
+        "Borras o pospones contenido por imaginar lo que otras personas pensarán.",
+        "Te cuesta presentar tu trabajo aun cuando sabes lo que quieres comunicar.",
+        "Quieres practicar cómo expresarte cuando te sientes expuesta."
+      ],
+      "queTrabajas": [
+        "Las ideas sobre ti que aparecen cuando vas a mostrarte.",
+        "El miedo a ser vista y a la opinión de otras personas.",
+        "La práctica de sostener lo que quieres comunicar."
+      ],
+      "incluye": [
+        "Audios.",
+        "Ejercicios de autoconcepto."
+      ],
+      "howToUse": [
+        "Identifica una situación en la que te gustaría mostrarte con más confianza.",
+        "Usa los audios y ejercicios para observar lo que te dices antes de hacerlo.",
+        "Elige una oportunidad real para practicar sostener tu mensaje."
+      ],
+      "cta": {
+        "label": "Quiero explorar Magnetic Confidence",
+        "type": "purchase"
+      },
+      "faqs": [
+        {
+          "question": "¿Solo sirve para publicar en redes?",
+          "answer": "Las redes son un ejemplo. El trabajo se centra en el miedo a ser vista y en sostener lo que quieres decir cuando te sientes expuesta."
+        },
+        {
+          "question": "¿Qué voy a encontrar?",
+          "answer": "Audios y ejercicios de autoconcepto para trabajar cómo te percibes al mostrarte."
+        },
+        {
+          "question": "¿Cómo llevo el trabajo a mi vida?",
+          "answer": "Puedes practicar con una situación concreta: presentar tu trabajo, compartir una idea o expresar un mensaje que has estado posponiendo."
+        }
+      ],
+      "kind": "product",
+      "price": null,
+      "currency": null
+    },
+    {
+      "slug": "manifestation-planner",
+      "name": "Manifestation Planner",
+      "eyebrow": "Ponle fecha a lo que quieres construir.",
+      "lead": "Escribiste tus metas en enero, pero abres tu calendario y ninguna tiene espacio esta semana. En esta agenda digital conectas cada meta con un hábito y una acción que puedas poner en fecha.",
+      "expandedBody": [
+        "Tus metas necesitan encontrarse con tu semana. Cuando todo lo urgente ocupa el calendario, aquello que deseas puede seguir siendo una buena intención que revisas solo de vez en cuando.",
+        "Esta agenda digital te propone conectar cada meta con un hábito y una acción que puedas poner en fecha. Trabajas con el espacio real que tienes para empezar a darle continuidad a lo que importa para ti."
+      ],
+      "intendedAudience": [
+        "Tienes metas claras, pero rara vez aparecen en tu calendario.",
+        "Quieres traducir una intención amplia en acciones concretas.",
+        "Buscas una forma de relacionar lo que deseas con tus hábitos."
+      ],
+      "queTrabajas": [
+        "La relación entre tus metas y el tiempo que les asignas.",
+        "Los hábitos que pueden acompañar cada objetivo.",
+        "Las acciones concretas que puedes poner en fecha."
+      ],
+      "incluye": [
+        "Agenda digital."
+      ],
+      "howToUse": [
+        "Elige una meta que quieras empezar a atender.",
+        "Relaciona esa meta con un hábito y una acción concreta.",
+        "Asigna una fecha a la acción y llévala a tu calendario."
+      ],
+      "cta": {
+        "label": "Quiero mi Manifestation Planner",
+        "type": "purchase"
+      },
+      "faqs": [
+        {
+          "question": "¿Es una agenda física o digital?",
+          "answer": "Es una agenda digital."
+        },
+        {
+          "question": "¿Qué voy a planear?",
+          "answer": "Tus metas, los hábitos relacionados con ellas y las acciones que puedes poner en fecha."
+        },
+        {
+          "question": "¿Puedo usarla con una sola meta?",
+          "answer": "Sí. Puedes empezar por una meta y trabajar cómo se traduce en un hábito y una acción concreta."
+        }
+      ],
+      "kind": "product",
+      "price": null,
+      "currency": null
+    },
+    {
+      "slug": "the-morning-ritual",
+      "name": "The Morning Ritual",
+      "eyebrow": "Empieza el día con una intención propia.",
+      "lead": "Crea tu rutina de manifestación antes de abrir los mensajes del día. Con una meditación imaginas una escena que quieres vivir, eliges una afirmación que te ayude a sostenerla y usas el journaling para decidir qué puedes hacer hoy en esa dirección.",
+      "expandedBody": [
+        "Antes de que los mensajes te digan qué atender, puedes darte un momento para recordar qué quieres vivir. Ese espacio al inicio del día te permite elegir con qué intención quieres entrar en lo que sigue.",
+        "The Morning Ritual conecta una meditación, una afirmación y una práctica de journaling. Imaginas una escena que quieres vivir y aterrizas esa intención en algo que puedes hacer hoy."
+      ],
+      "intendedAudience": [
+        "Sueles empezar el día respondiendo a lo que otras personas necesitan.",
+        "Quieres incorporar una práctica de manifestación a tu mañana.",
+        "Buscas conectar una intención con una acción para ese mismo día."
+      ],
+      "queTrabajas": [
+        "Una escena que represente lo que quieres vivir.",
+        "Una afirmación que te ayude a sostener tu intención.",
+        "Una acción posible para llevar esa intención al día."
+      ],
+      "incluye": [
+        "Meditación.",
+        "Práctica de afirmaciones y journaling."
+      ],
+      "howToUse": [
+        "Escucha la meditación e imagina una escena que quieres vivir.",
+        "Elige una afirmación que te ayude a sostener esa intención.",
+        "Usa el journaling para decidir qué puedes hacer hoy en esa dirección."
+      ],
+      "cta": {
+        "label": "Quiero crear mi ritual de mañana",
+        "type": "purchase"
+      },
+      "faqs": [
+        {
+          "question": "¿En qué momento se propone hacerlo?",
+          "answer": "La propuesta es practicarlo al inicio del día, antes de abrir los mensajes."
+        },
+        {
+          "question": "¿Qué prácticas reúne?",
+          "answer": "Meditación, afirmaciones y journaling."
+        },
+        {
+          "question": "¿Cómo cierro la práctica?",
+          "answer": "Con una decisión sobre algo que puedes hacer ese día en dirección a tu intención."
+        }
+      ],
+      "kind": "product",
+      "price": null,
+      "currency": null
+    },
+    {
+      "slug": "the-night-reset",
+      "name": "The Night Reset",
+      "eyebrow": "Dale un cierre al día.",
+      "lead": "Cierras la laptop, pero en la cama vuelves a abrir las ventas del día. Una cifra basta para que empieces a rehacer mañana entero en tu cabeza. Estos audios nocturnos de relajación, visualización y afirmaciones te dan una práctica de cierre para dejar el negocio por hoy y descansar.",
+      "expandedBody": [
+        "El trabajo puede terminar en la pantalla y seguir abierto en tu cabeza. Una cifra, un pendiente o una conversación bastan para llevarte otra vez a lo que necesitas resolver mañana.",
+        "The Night Reset propone una práctica nocturna con audios de relajación, visualización y afirmaciones. Un espacio para cerrar el día y acompañar la transición entre lo que hiciste y tu momento de descanso."
+      ],
+      "intendedAudience": [
+        "Sigues revisando el negocio o sus pendientes cuando ya terminó tu jornada.",
+        "Te descubres organizando el día siguiente mientras intentas descansar.",
+        "Quieres incorporar una práctica de cierre a tu noche."
+      ],
+      "queTrabajas": [
+        "La transición entre el tiempo de trabajo y el descanso.",
+        "Un momento de relajación y visualización al cerrar el día.",
+        "La práctica de dejar los pendientes de trabajo por hoy."
+      ],
+      "incluye": [
+        "Audios nocturnos de relajación, visualización y afirmaciones."
+      ],
+      "howToUse": [
+        "Elige un momento de tu noche para dar por terminada la jornada.",
+        "Sigue los audios de relajación, visualización y afirmaciones.",
+        "Usa la práctica como una señal de cierre antes de descansar."
+      ],
+      "cta": {
+        "label": "Quiero crear mi cierre del día",
+        "type": "purchase"
+      },
+      "faqs": [
+        {
+          "question": "¿Qué tipo de contenido incluye?",
+          "answer": "Audios nocturnos de relajación, visualización y afirmaciones."
+        },
+        {
+          "question": "¿Cuál es la intención de esta práctica?",
+          "answer": "Acompañar el cierre del día y la transición entre el trabajo y el descanso."
+        },
+        {
+          "question": "¿En qué momento lo uso?",
+          "answer": "En tu rutina nocturna, cuando quieras dejar por hoy el negocio y sus pendientes."
+        }
+      ],
+      "kind": "product",
+      "price": null,
+      "currency": null
+    },
+    {
+      "slug": "the-vision-board-method",
+      "name": "The Vision Board Method",
+      "eyebrow": "Haz que tus imágenes tengan dirección.",
+      "lead": "El tablero del año pasado sigue frente a tu escritorio. Pusiste una foto que representaba trabajar por tu cuenta, pero al verla hoy te cuesta nombrar un paso que diste hacia eso. En este taller grabado usas las plantillas para darle a cada imagen un significado, una decisión y una acción con fecha. Tu tablero te sirve también el lunes que tienes que elegir por dónde empezar.",
+      "expandedBody": [
+        "Una imagen puede emocionarte y seguir sin decirte por dónde empezar. Para que tu tablero dialogue con tu vida, necesitas reconocer qué significa cada elección y cómo quieres llevarla a una decisión.",
+        "En este taller grabado trabajas con plantillas para conectar cada imagen con un significado, una decisión y una acción con fecha. Tu visión se convierte en una referencia a la que puedes volver cuando toca elegir qué hacer."
+      ],
+      "intendedAudience": [
+        "Has creado tableros de visión que después dejaste de consultar.",
+        "Quieres entender qué representa cada imagen que eliges.",
+        "Buscas relacionar tu visión con decisiones y acciones concretas."
+      ],
+      "queTrabajas": [
+        "El significado personal de las imágenes de tu tablero.",
+        "Las decisiones relacionadas con lo que quieres vivir.",
+        "Las acciones con fecha que pueden acercar esa visión a tu rutina."
+      ],
+      "incluye": [
+        "Taller grabado.",
+        "Plantillas para construir tu tablero de visión."
+      ],
+      "howToUse": [
+        "Sigue el taller grabado y trabaja con sus plantillas.",
+        "Da a cada imagen un significado y una decisión concreta.",
+        "Define una acción con fecha para empezar a trabajar en tu visión."
+      ],
+      "cta": {
+        "label": "Quiero crear mi vision board",
+        "type": "purchase"
+      },
+      "faqs": [
+        {
+          "question": "¿El taller es en vivo?",
+          "answer": "El taller es grabado."
+        },
+        {
+          "question": "¿Incluye materiales para trabajar?",
+          "answer": "Sí. Incluye plantillas para relacionar las imágenes con significados, decisiones y acciones."
+        },
+        {
+          "question": "¿Puedo partir de un tablero que ya tengo?",
+          "answer": "Puedes usar tu tablero como punto de partida para revisar qué significa cada imagen y qué decisión o acción quieres vincular con ella."
+        }
+      ],
+      "kind": "product",
+      "price": null,
+      "currency": null
+    },
+    {
+      "slug": "higher-self-journal",
+      "name": "Higher Self Journal",
+      "eyebrow": "Lleva tu próxima versión a tus conversaciones de hoy.",
+      "lead": "A las nueve decides que hoy vas a respetar tu hora de salida. A las siete entra un «¿me lo puedes mandar hoy?» y ya estás abriendo la laptop. Con las preguntas de mañana y noche ensayas qué contestaría la mujer que quieres ser y revisas las palabras que de verdad usaste. Al día siguiente tienes algo concreto que practicar.",
+      "expandedBody": [
+        "Puedes tener muy claro cómo quieres responder y descubrir, al final del día, que volviste a hacer lo de siempre. Entre tu intención y una conversación real aparecen hábitos que vale la pena observar.",
+        "Higher Self Journal utiliza preguntas de mañana y noche para acompañar ese trabajo. Primero ensayas cómo respondería la mujer que quieres ser; después revisas qué dijiste y qué quieres practicar al día siguiente."
+      ],
+      "intendedAudience": [
+        "Te propones límites que te cuesta sostener cuando alguien te pide algo.",
+        "Quieres observar cómo se expresa tu identidad en conversaciones reales.",
+        "Buscas una práctica escrita que conecte intención y revisión del día."
+      ],
+      "queTrabajas": [
+        "La forma en que quieres responder desde tu identidad elegida.",
+        "Las palabras y decisiones que realmente usaste durante el día.",
+        "Una situación concreta para practicar de nuevo mañana."
+      ],
+      "incluye": [
+        "Journal con preguntas de mañana y noche."
+      ],
+      "howToUse": [
+        "Por la mañana, ensaya por escrito cómo quieres responder a una situación.",
+        "Por la noche, revisa las palabras y decisiones que realmente usaste.",
+        "Elige algo concreto que quieras practicar al día siguiente."
+      ],
+      "cta": {
+        "label": "Quiero mi Higher Self Journal",
+        "type": "purchase"
+      },
+      "faqs": [
+        {
+          "question": "¿Cuándo se utilizan las preguntas?",
+          "answer": "La propuesta incluye preguntas para la mañana y para la noche."
+        },
+        {
+          "question": "¿Qué tipo de situaciones puedo revisar?",
+          "answer": "Situaciones cotidianas en las que quieras responder de otra manera, como sostener un límite, tomar una decisión o atender una petición."
+        },
+        {
+          "question": "¿Cuál es el propósito de revisar lo que pasó?",
+          "answer": "Reconocer la distancia entre lo que querías hacer y lo que hiciste, para elegir una práctica concreta para el día siguiente."
+        }
+      ],
+      "kind": "product",
+      "price": null,
+      "currency": null
+    },
+    {
+      "slug": "rich-girl-mindset",
+      "name": "Rich Girl Mindset",
+      "eyebrow": "Escucha lo que te dices antes de presentar tu valor.",
+      "lead": "«No lo van a pagar». Todavía nadie ha visto tu propuesta y tú ya le bajaste al precio. En este curso revisas cómo el merecimiento y tus creencias sobre el dinero intervienen cuando pones una tarifa, ofreces un descuento o decides cuánto pedir. Trabajas en sostener el valor de tu trabajo al presentar una oferta.",
+      "expandedBody": [
+        "A veces el primer descuento ocurre antes de enviar una propuesta. Anticipas una objeción y ajustas tu tarifa sin haber tenido la conversación. Esa decisión puede decir mucho sobre lo que crees que puedes pedir y recibir.",
+        "En este curso revisas cómo el merecimiento y tus creencias sobre el dinero participan cuando pones una tarifa, ofreces un descuento o presentas una oferta. El foco está en reconocer esas respuestas y practicar sostener el valor de tu trabajo."
+      ],
+      "intendedAudience": [
+        "Bajas tus precios antes de saber qué piensa la otra persona.",
+        "Te incomoda decir cuánto cobras o pedir lo que deseas recibir.",
+        "Quieres revisar las creencias que llevas a tus conversaciones comerciales."
+      ],
+      "queTrabajas": [
+        "El merecimiento y las ideas sobre cuánto puedes pedir.",
+        "Los motivos que aparecen cuando decides ofrecer un descuento.",
+        "La manera de sostener el valor de tu trabajo al presentar una oferta."
+      ],
+      "incluye": [
+        "Curso sobre merecimiento y creencias relacionadas con el dinero."
+      ],
+      "howToUse": [
+        "Parte de una tarifa, propuesta o conversación comercial real.",
+        "Revisa qué creencias intervienen cuando decides cuánto pedir.",
+        "Lleva lo trabajado a la forma en que presentas tu siguiente oferta."
+      ],
+      "cta": {
+        "label": "Quiero explorar Rich Girl Mindset",
+        "type": "purchase"
+      },
+      "faqs": [
+        {
+          "question": "¿En qué situaciones se enfoca el curso?",
+          "answer": "En poner una tarifa, ofrecer un descuento, decidir cuánto pedir y presentar una oferta."
+        },
+        {
+          "question": "¿Qué voy a trabajar sobre el dinero?",
+          "answer": "Cómo el merecimiento y tus creencias sobre el dinero intervienen en la valoración y presentación de tu trabajo."
+        },
+        {
+          "question": "¿Qué lo distingue de Money Rewire?",
+          "answer": "Money Rewire parte de tus ideas sobre generar y recibir dinero. Rich Girl Mindset se enfoca en cómo esas creencias aparecen al poner precios, ofrecer descuentos y presentar una oferta."
+        }
+      ],
+      "kind": "product",
+      "price": null,
+      "currency": null
+    },
+    {
+      "slug": "el-alquimista",
+      "name": "El Alquimista",
+      "eyebrow": "Dale continuidad a tu trabajo interno.",
+      "lead": "Te inspira una meditación y, a media tarde, vuelves a hablarte exactamente igual. Durante 21 días tienes audios, meditaciones y un workbook para dar continuidad a tu trabajo interno y observar dónde aparece en tu rutina.",
+      "expandedBody": [
+        "Hay prácticas que te hacen sentir una posibilidad distinta, pero después vuelves a tu rutina y a la misma forma de hablarte. La continuidad te permite observar qué ocurre entre ese momento de inspiración y las decisiones del resto del día.",
+        "El Alquimista propone un recorrido de 21 días con audios, meditaciones y un workbook. Un espacio para seguir trabajando contigo y reconocer cómo ese trabajo aparece en lo que piensas, dices y haces."
+      ],
+      "intendedAudience": [
+        "Te inspiran las prácticas de desarrollo personal, pero te cuesta darles continuidad.",
+        "Quieres observar la forma en que te hablas a lo largo del día.",
+        "Buscas un recorrido de 21 días para acompañar tu trabajo interno."
+      ],
+      "queTrabajas": [
+        "La continuidad de tu práctica personal.",
+        "La observación de tu diálogo interno en la vida cotidiana.",
+        "La relación entre tus prácticas y lo que ocurre en tu rutina."
+      ],
+      "incluye": [
+        "Audios.",
+        "Meditaciones.",
+        "Workbook.",
+        "Recorrido de 21 días."
+      ],
+      "howToUse": [
+        "Recorre los materiales durante los 21 días de la propuesta.",
+        "Acompaña los audios y meditaciones con el trabajo escrito.",
+        "Observa dónde aparece lo trabajado en tu manera de hablarte y en tu rutina."
+      ],
+      "cta": {
+        "label": "Quiero empezar El Alquimista",
+        "type": "purchase"
+      },
+      "faqs": [
+        {
+          "question": "¿Cuánto dura el recorrido?",
+          "answer": "La propuesta se desarrolla durante 21 días."
+        },
+        {
+          "question": "¿Qué materiales incluye?",
+          "answer": "Audios, meditaciones y un workbook."
+        },
+        {
+          "question": "¿Cuál es el foco de estos 21 días?",
+          "answer": "Dar continuidad a tu trabajo interno y observar cómo aparece en tu rutina cotidiana."
+        }
+      ],
+      "kind": "product",
+      "price": null,
+      "currency": null
+    },
+    {
+      "slug": "mentoria-privada",
+      "name": "Mentoría privada 1:1",
+      "eyebrow": "Trabajemos con lo que te está pasando.",
+      "lead": "Llegas con situaciones que se te repiten: aceptas un proyecto que querías rechazar o vuelves a consultar una decisión que ya habías tomado. En la mentoría privada trabajamos con lo que sucede esa semana y revisamos juntas qué pasa cuando respondes distinto. Te llevas tus patrones identificados, criterios propios para decidir y herramientas que ya practicaste en tus conversaciones y proyectos. Consultar mentoría →",
+      "expandedBody": [
+        "Una conversación, un proyecto o una decisión pendiente pueden mostrar un patrón que ya conoces. En la mentoría privada llevamos esos momentos al centro del trabajo para mirar qué sucede y qué quieres intentar de otra manera.",
+        "Trabajamos con las situaciones de tu semana y revisamos juntas qué ocurre cuando respondes distinto. Construyes criterios propios para decidir y practicas herramientas dentro de tus conversaciones y proyectos reales."
+      ],
+      "intendedAudience": [
+        "Reconoces situaciones que se repiten en tus decisiones o relaciones de trabajo.",
+        "Quieres revisar un patrón a partir de lo que sucede en tu semana.",
+        "Buscas acompañamiento individual para practicar respuestas diferentes."
+      ],
+      "queTrabajas": [
+        "Los patrones que aparecen en situaciones concretas.",
+        "Tus criterios propios para tomar decisiones.",
+        "La práctica y revisión de respuestas diferentes en tu vida real."
+      ],
+      "incluye": [
+        "Acompañamiento privado 1:1.",
+        "Trabajo sobre situaciones de tu semana.",
+        "Revisión de patrones, decisiones y herramientas aplicadas."
+      ],
+      "howToUse": [
+        "Envía tu solicitud y cuenta qué situaciones te gustaría trabajar.",
+        "Lleva al acompañamiento ejemplos concretos de tu semana.",
+        "Practica respuestas distintas y revisa lo que ocurre al llevarlas a tu vida."
+      ],
+      "cta": {
+        "label": "Consultar mentoría",
+        "type": "request"
+      },
+      "faqs": [
+        {
+          "question": "¿Con qué puedo llegar a la mentoría?",
+          "answer": "Con situaciones que se repiten: un proyecto que te cuesta rechazar, una decisión que vuelves a consultar o una conversación en la que quieres responder de otra manera."
+        },
+        {
+          "question": "¿Cómo se enfoca el trabajo?",
+          "answer": "Partimos de lo que sucede en tu semana, identificamos patrones y revisamos lo que ocurre cuando practicas una respuesta distinta."
+        },
+        {
+          "question": "¿Cómo solicito información?",
+          "answer": "Completa el formulario de solicitud y selecciona Mentoría privada 1:1. Cuéntanos qué te gustaría trabajar para dar contexto a tu consulta."
+        }
+      ],
+      "kind": "service",
+      "price": null,
+      "currency": null
+    },
+    {
+      "slug": "identity-intensive",
+      "name": "Identity Intensive",
+      "eyebrow": "Una decisión. Dos horas para trabajarla.",
+      "lead": "Si hay una decisión concreta que sigues aplazando, dedicamos dos horas a reconocer el patrón, trabajarlo con hipnosis guiada y definir tu plan. Incluye grabación. USD 289. Solicitar sesión →",
+      "expandedBody": [
+        "Hay una decisión que vuelve a aparecer y que sigues dejando para después. Identity Intensive propone dedicarle un espacio individual para reconocer el patrón que participa en esa pausa y trabajar con él.",
+        "Durante dos horas trabajamos con hipnosis guiada y definimos un plan a partir de esa decisión. La sesión incluye grabación para que puedas volver a lo trabajado."
+      ],
+      "intendedAudience": [
+        "Tienes una decisión concreta que sigues aplazando.",
+        "Quieres dedicar un espacio individual a reconocer el patrón que aparece.",
+        "Buscas salir de la sesión con un plan relacionado con esa decisión."
+      ],
+      "queTrabajas": [
+        "El patrón relacionado con la decisión que estás posponiendo.",
+        "Ese patrón a través de hipnosis guiada.",
+        "Un plan definido a partir de lo trabajado en la sesión."
+      ],
+      "incluye": [
+        "Sesión individual de dos horas.",
+        "Hipnosis guiada.",
+        "Definición de un plan.",
+        "Grabación de la sesión."
+      ],
+      "howToUse": [
+        "Solicita tu sesión y describe la decisión que quieres trabajar.",
+        "Dedica las dos horas a reconocer el patrón y trabajarlo con hipnosis guiada.",
+        "Retoma el plan definido y la grabación para volver a lo trabajado."
+      ],
+      "cta": {
+        "label": "Solicitar sesión",
+        "type": "request"
+      },
+      "faqs": [
+        {
+          "question": "¿Cuánto dura y cuál es la inversión?",
+          "answer": "La sesión dura dos horas y la inversión es de USD 289."
+        },
+        {
+          "question": "¿Qué incluye la sesión?",
+          "answer": "Trabajo para reconocer el patrón, hipnosis guiada, definición de un plan y grabación."
+        },
+        {
+          "question": "¿Qué necesito identificar antes de solicitarla?",
+          "answer": "Una decisión concreta que estás aplazando y que te gustaría trabajar durante la sesión."
+        }
+      ],
+      "kind": "service",
+      "price": 289,
+      "currency": "USD"
+    }
+  ]
+}

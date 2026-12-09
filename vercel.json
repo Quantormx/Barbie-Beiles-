@@ -2,6 +2,26 @@
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "routes": [
     {
+      "src": "/universo-delulu/?",
+      "dest": "/ecosistema/tienda.html"
+    },
+    {
+      "src": "/universo-delulu/([a-z0-9-]+)/?",
+      "dest": "/ecosistema/productos/$1.html"
+    },
+    {
+      "src": "/carrito/?",
+      "dest": "/ecosistema/carrito.html"
+    },
+    {
+      "src": "/contacto/?",
+      "dest": "/ecosistema/contacto.html"
+    },
+    {
+      "src": "/privacidad/?",
+      "dest": "/ecosistema/privacidad.html"
+    },
+    {
       "src": "/",
       "dest": "/ecosistema/index.html"
     },

@@ -1,0 +1,90 @@
+[
+  {
+    "slug": "identity-reset",
+    "name": "Identity Reset",
+    "kind": "product",
+    "priceMinor": null,
+    "currency": null,
+    "enabled": true
+  },
+  {
+    "slug": "the-art-of-detachment",
+    "name": "The Art of Detachment",
+    "kind": "product",
+    "priceMinor": null,
+    "currency": null,
+    "enabled": true
+  },
+  {
+    "slug": "money-rewire",
+    "name": "Money Rewire",
+    "kind": "product",
+    "priceMinor": null,
+    "currency": null,
+    "enabled": true
+  },
+  {
+    "slug": "magnetic-confidence",
+    "name": "Magnetic Confidence",
+    "kind": "product",
+    "priceMinor": null,
+    "currency": null,
+    "enabled": true
+  },
+  {
+    "slug": "manifestation-planner",
+    "name": "Manifestation Planner",
+    "kind": "product",
+    "priceMinor": null,
+    "currency": null,
+    "enabled": true
+  },
+  {
+    "slug": "the-morning-ritual",
+    "name": "The Morning Ritual",
+    "kind": "product",
+    "priceMinor": null,
+    "currency": null,
+    "enabled": true
+  },
+  {
+    "slug": "the-night-reset",
+    "name": "The Night Reset",
+    "kind": "product",
+    "priceMinor": null,
+    "currency": null,
+    "enabled": true
+  },
+  {
+    "slug": "the-vision-board-method",
+    "name": "The Vision Board Method",
+    "kind": "product",
+    "priceMinor": null,
+    "currency": null,
+    "enabled": true
+  },
+  {
+    "slug": "higher-self-journal",
+    "name": "Higher Self Journal",
+    "kind": "product",
+    "priceMinor": null,
+    "currency": null,
+    "enabled": true
+  },
+  {
+    "slug": "rich-girl-mindset",
+    "name": "Rich Girl Mindset",
+    "kind": "product",
+    "priceMinor": null,
+    "currency": null,
+    "enabled": true
+  },
+  {
+    "slug": "el-alquimista",
+    "name": "El Alquimista",
+    "kind": "product",
+    "priceMinor": null,
+    "currency": null,
+    "enabled": true
+  }
+]
