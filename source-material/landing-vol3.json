@@ -1,0 +1,56 @@
+{
+  "source": "EDICIÓN LANDING vol.3.docx",
+  "tgmParagraphs": [
+    "Terminas otro día de trabajo, abres Instagram y ves a mujeres viajando, creciendo sus negocios, disfrutando de sus relaciones y viviendo una vida que tú también quisieras tener. Cierras el celular y te preguntas: ¿qué tienen ellas que yo no?",
+    "Porque tú también tienes sueños enormes, ideas, talento y ambición, pero pasan los meses y sigues posponiendo decisiones, dudando de ti y repitiendo situaciones que juraste que no volverías a vivir.",
+    "¿Y si lo que te está frenando no es tu capacidad, sino lo que inconscientemente has aprendido a creer sobre ti y sobre lo que es posible para ti?",
+    "The Guide Method es una experiencia de transformación de 8 semanas en la que, a través de la Manifestación Cuántica, aprenderás a reprogramar tu subconsciente y transformar tu identidad para crear más dinero, construir relaciones increíbles y tener la confianza y la libertad de vivir la vida que realmente quieres, en lugar de conformarte con la que tienes."
+  ],
+  "featured": {
+    "identity-reset": {
+      "tagline": "Conviértete en tu nueva versión.",
+      "hook": "Cada cierto tiempo decides que ahora sí vas a cambiar tu vida. Empiezas nuevos hábitos, haces planes, te prometes que esta vez será diferente y, unas semanas después, vuelves a ser la misma de antes. No necesitas hacer otra lista de propósitos, necesitas cambiar los patrones que te hacen regresar a tu antigua versión.",
+      "description": "Una experiencia de 7 días de autodescubrimiento y transformación de identidad que te ayudará a identificar quién estás siendo hoy, definir quién quieres ser y comenzar a tomar decisiones como esa mujer."
+    },
+    "the-art-of-detachment": {
+      "tagline": "Desea sin perseguir. Confía sin controlar.",
+      "hook": "Revisas tu cuenta bancaria esperando que llegue ese dinero, buscas señales de que tu manifestación está cerca y te preguntas constantemente cuándo va a suceder eso que tanto deseas. Quieres confiar, pero terminas analizando cada detalle, intentando controlar cómo sucederán las cosas y cuestionándote qué más tienes que hacer para que lleguen. ¿Y si pudieras desear algo profundamente sin que tu felicidad dependiera de conseguirlo?",
+      "description": "Una experiencia diseñada para enseñarte a liberar la necesidad de controlar el cómo, el cuándo y el resultado, desarrollar confianza en medio de la incertidumbre y seguir disfrutando de tu vida mientras construyes la realidad que deseas. Porque desapegarte no significa renunciar a tus deseos, sino dejar de necesitar que se cumplan para sentirte plena hoy."
+    },
+    "money-rewire": {
+      "tagline": "Transforma tu relación con el dinero.",
+      "hook": "Recibes dinero y, en lugar de disfrutarlo, inmediatamente empiezas a pensar en todo lo que tienes que pagar, cuánto te va a quedar y cuándo volverás a recibir más. Quieres ganar más, pero incluso cuando lo consigues, la preocupación sigue ahí.",
+      "description": "Te ayuda a identificar y transformar las creencias inconscientes que condicionan tu relación con el dinero, a través de audios y ejercicios de reprogramación mental diseñados para desarrollar una relación más segura, expansiva y abundante con tus finanzas."
+    }
+  },
+  "experiences": {
+    "eyebrow": "MUJERES EXTRAORDINARIAS",
+    "title": "EXPERIENCIAS EXTRAORDINARIAS",
+    "tagline": "The energy. The women. The transformation.",
+    "description": "Grandes conversaciones, conexiones extraordinarias, mentalidades expansivas y mujeres que se atreven a querer más. Un universo de experiencias en vivo donde la ambición, la espiritualidad, la riqueza y la energía femenina se encuentran. Diseñado para inspirarte, desafiar tus propios límites, elevar tus estándares y conectar con mujeres que comparten tu visión de una vida extraordinaria. Más que un evento, una nueva manera de experimentar la vida.",
+    "cta": "QUIERO SER PARTE"
+  },
+  "podcast": {
+    "eyebrow": "EL PODCAST",
+    "title": "CEO DEL UNIVERSO",
+    "description": "Las conversaciones que tendríamos saliendo de pilates, con un matcha en mano. Empiezan con un «te tengo que contar algo» y terminan cambiándote la perspectiva de toda tu vida. Hablamos de manifestación, dinero, relaciones, energía, mentalidad millonaria y de todo lo que implica convertirte en la mujer que siempre has querido ser. Sin filtros, con mucho humor y con ideas que te harán cuestionar tus propios límites y atreverte a querer más.",
+    "cta": "ESCUCHAR EL PODCAST"
+  },
+  "catalog": {
+    "title": "UNIVERSO DELULU",
+    "tagline": "Sé lo suficiente delulu para creer que es posible.",
+    "description": "¿Qué harías si empezaras a creer que eso que tanto admiras en otras mujeres también es posible para ti? Aquí encuentras mis audios, diarios y programas para trabajar lo que crees de ti y llevarlo a decisiones reales: ponerle fecha a esa idea, sostener tu precio o volver a elegir quién quieres ser."
+  },
+  "confirmedPricesUSD": {
+    "identity-reset": 27,
+    "the-art-of-detachment": 37,
+    "money-rewire": 47,
+    "magnetic-confidence": 47,
+    "manifestation-planner": 27,
+    "the-morning-ritual": 27,
+    "the-night-reset": 57,
+    "the-vision-board-method": 47,
+    "higher-self-journal": 27,
+    "rich-girl-mindset": 67
+  }
+}

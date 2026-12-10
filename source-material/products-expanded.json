@@ -4,21 +4,21 @@
     {
       "slug": "identity-reset",
       "name": "Identity Reset",
-      "eyebrow": "Vuelve a elegir quién quieres ser.",
-      "lead": "¿Cuándo fue la última vez que elegiste lo que piensas de ti? Quizá llevas años presentándote como «la que siempre tiene un plan» y hoy hasta te da pena admitir que quieres otra vida. En este workbook de siete días revisas qué aprendiste a ser, qué quieres conservar y qué estás lista para dejar atrás. Terminas con tu identidad elegida por escrito y una decisión concreta para empezar a vivirla.",
+      "eyebrow": "Conviértete en tu nueva versión",
+      "lead": "Cada cierto tiempo decides que ahora sí vas a cambiar tu vida. Empiezas nuevos hábitos, haces planes, te prometes que esta vez será diferente y, unas semanas después, vuelves a ser la misma de antes. No necesitas hacer otra lista de propósitos, necesitas cambiar los patrones que te hacen regresar a tu antigua versión. Identity Reset es una experiencia de 7 días de autodescubrimiento y transformación de identidad que te ayudará a identificar quién estás siendo hoy, definir quién quieres ser y comenzar a tomar decisiones como esa mujer.",
       "expandedBody": [
-        "A veces tu vida cambia antes de que cambie la forma en que te describes. Sigues tomando decisiones desde una versión de ti que resolvió mucho, pero que quizá ya no representa lo que quieres construir.",
-        "Identity Reset te propone dedicar siete días a mirar esa historia con atención. Pones en palabras qué quieres conservar, qué estás lista para soltar y cómo se vería una decisión tomada desde tu identidad elegida."
+        "Cada cierto tiempo decides que ahora sí vas a cambiar tu vida. Empiezas nuevos hábitos, haces planes, te prometes que esta vez será diferente y, unas semanas después, vuelves a ser la misma de antes. No necesitas hacer otra lista de propósitos, necesitas cambiar los patrones que te hacen regresar a tu antigua versión.",
+        "Identity Reset es una experiencia de 7 días de autodescubrimiento y transformación de identidad que te ayudará a identificar quién estás siendo hoy, definir quién quieres ser y comenzar a tomar decisiones como esa mujer."
       ],
       "intendedAudience": [
-        "Te cuesta reconocer qué deseas hoy, más allá del plan que hiciste hace años.",
-        "Sientes que algunas etiquetas sobre ti se han convertido en límites.",
-        "Quieres empezar una etapa con una dirección que hayas elegido tú."
+        "Empiezas nuevos hábitos y terminas regresando a patrones anteriores.",
+        "Quieres reconocer quién estás siendo hoy y definir quién quieres ser.",
+        "Buscas tomar decisiones alineadas con tu nueva identidad."
       ],
       "queTrabajas": [
-        "La historia que repites cuando te presentas y explicas tus decisiones.",
-        "Las cualidades y creencias que quieres conservar o dejar atrás.",
-        "Una identidad elegida y su primera expresión en una decisión concreta."
+        "Los patrones que te hacen volver a tu antigua versión.",
+        "La identidad de la mujer que quieres ser.",
+        "Decisiones que expresen esa nueva identidad en tu vida diaria."
       ],
       "incluye": [
         "Workbook de siete días."
@@ -39,7 +39,7 @@
         },
         {
           "question": "¿Qué voy a trabajar?",
-          "answer": "La historia que cuentas de ti, lo que quieres conservar y la identidad desde la que deseas tomar tus próximas decisiones."
+          "answer": "Los patrones que repites, quién estás siendo hoy y la identidad desde la que quieres tomar tus próximas decisiones."
         },
         {
           "question": "¿Con qué cierro el workbook?",
@@ -47,17 +47,17 @@
         }
       ],
       "kind": "product",
-      "price": null,
-      "currency": null
+      "price": 27,
+      "currency": "USD"
     },
     {
       "slug": "the-art-of-detachment",
       "name": "The Art of Detachment",
-      "eyebrow": "Haz espacio para tu vida mientras algo se resuelve.",
-      "lead": "Te invitan a salir el viernes y dejas la noche libre por si esa persona te escribe. Lo que duele es darte cuenta de todo lo que pones en pausa mientras esperas que alguien más decida. Con el workbook y las visualizaciones practicas el arte del desapego: reconocer qué estás intentando controlar y recuperar la libertad de hacer tus planes, incluso cuando el resultado te importa.",
+      "eyebrow": "Desea sin perseguir. Confía sin controlar.",
+      "lead": "Revisas tu cuenta bancaria esperando que llegue ese dinero, buscas señales de que tu manifestación está cerca y te preguntas constantemente cuándo va a suceder eso que tanto deseas. Quieres confiar, pero terminas analizando cada detalle, intentando controlar cómo sucederán las cosas y cuestionándote qué más tienes que hacer para que lleguen. ¿Y si pudieras desear algo profundamente sin que tu felicidad dependiera de conseguirlo? The Art of Detachment es una experiencia diseñada para enseñarte a liberar la necesidad de controlar el cómo, el cuándo y el resultado, desarrollar confianza en medio de la incertidumbre y seguir disfrutando de tu vida mientras construyes la realidad que deseas. Porque desapegarte no significa renunciar a tus deseos, sino dejar de necesitar que se cumplan para sentirte plena hoy.",
       "expandedBody": [
-        "Cuando una respuesta ocupa toda tu atención, hasta tus propios planes pueden quedarse esperando. El desapego se practica en esos momentos pequeños: lo que revisas una y otra vez, lo que pospones y lo que intentas asegurar.",
-        "Este workbook y sus visualizaciones te ayudan a reconocer dónde estás colocando tu energía y a elegir qué hacer con lo que sí está en tus manos. Puedes seguir deseando algo y, al mismo tiempo, volver a participar en tu propia vida."
+        "Revisas tu cuenta bancaria esperando que llegue ese dinero, buscas señales de que tu manifestación está cerca y te preguntas constantemente cuándo va a suceder eso que tanto deseas. Quieres confiar, pero terminas analizando cada detalle, intentando controlar cómo sucederán las cosas y cuestionándote qué más tienes que hacer para que lleguen. ¿Y si pudieras desear algo profundamente sin que tu felicidad dependiera de conseguirlo?",
+        "The Art of Detachment es una experiencia diseñada para enseñarte a liberar la necesidad de controlar el cómo, el cuándo y el resultado, desarrollar confianza en medio de la incertidumbre y seguir disfrutando de tu vida mientras construyes la realidad que deseas. Porque desapegarte no significa renunciar a tus deseos, sino dejar de necesitar que se cumplan para sentirte plena hoy."
       ],
       "intendedAudience": [
         "Te descubres pendiente de una respuesta, una persona o un resultado.",
@@ -97,27 +97,27 @@
         }
       ],
       "kind": "product",
-      "price": null,
-      "currency": null
+      "price": 37,
+      "currency": "USD"
     },
     {
       "slug": "money-rewire",
       "name": "Money Rewire",
-      "eyebrow": "Observa las ideas que llevas a tus decisiones de dinero.",
-      "lead": "Tal vez cada vez que imaginas ganar más, lo primero que piensas es «entonces tendría que trabajar más horas». Con audios y ejercicios identificas de dónde viene esa idea y eliges una nueva creencia sobre las formas en que puedes generar o recibir dinero.",
+      "eyebrow": "Transforma tu relación con el dinero.",
+      "lead": "Recibes dinero y, en lugar de disfrutarlo, inmediatamente empiezas a pensar en todo lo que tienes que pagar, cuánto te va a quedar y cuándo volverás a recibir más. Quieres ganar más, pero incluso cuando lo consigues, la preocupación sigue ahí. Money Rewire te ayuda a identificar y transformar las creencias inconscientes que condicionan tu relación con el dinero, a través de audios y ejercicios de reprogramación mental diseñados para desarrollar una relación más segura, expansiva y abundante con tus finanzas.",
       "expandedBody": [
-        "Hay frases sobre el dinero que escuchaste tantas veces que hoy aparecen como una respuesta automática. Antes de explorar una posibilidad, quizá ya decidiste cuánto esfuerzo tendría que costarte o qué opciones están fuera de tu alcance.",
-        "Money Rewire reúne audios y ejercicios para reconocer esas ideas, mirar de dónde vienen y elegir cuáles quieres seguir llevando contigo. El trabajo empieza por tu manera de interpretar las posibilidades de generar y recibir dinero."
+        "Recibes dinero y, en lugar de disfrutarlo, inmediatamente empiezas a pensar en todo lo que tienes que pagar, cuánto te va a quedar y cuándo volverás a recibir más. Quieres ganar más, pero incluso cuando lo consigues, la preocupación sigue ahí.",
+        "Money Rewire te ayuda a identificar y transformar las creencias inconscientes que condicionan tu relación con el dinero, a través de audios y ejercicios de reprogramación mental diseñados para desarrollar una relación más segura, expansiva y abundante con tus finanzas."
       ],
       "intendedAudience": [
-        "Relacionas ganar más con trabajar cada vez más horas.",
-        "Identificas frases sobre el dinero que aprendiste en tu entorno.",
-        "Quieres revisar esas creencias antes de llevarlas a tu siguiente decisión."
+        "Recibes dinero y enseguida piensas en lo que tienes que pagar.",
+        "Incluso cuando ganas más, la preocupación sobre el dinero sigue presente.",
+        "Quieres reconocer las creencias inconscientes que condicionan tu relación con tus finanzas."
       ],
       "queTrabajas": [
-        "Las ideas aprendidas sobre generar y recibir dinero.",
-        "El origen de las creencias que aparecen en tus decisiones.",
-        "La elección de una nueva creencia que quieras practicar."
+        "Las creencias inconscientes relacionadas con el dinero.",
+        "Los pensamientos que aparecen al generar, recibir y disfrutar tus ingresos.",
+        "Una relación más segura, expansiva y abundante con tus finanzas."
       ],
       "incluye": [
         "Audios.",
@@ -135,7 +135,7 @@
       "faqs": [
         {
           "question": "¿En qué se enfoca Money Rewire?",
-          "answer": "En reconocer las ideas sobre el dinero que aprendiste y elegir cuáles quieres conservar."
+          "answer": "En identificar y transformar las creencias inconscientes que condicionan tu relación con el dinero, mediante audios y ejercicios de reprogramación mental."
         },
         {
           "question": "¿Qué materiales incluye?",
@@ -147,27 +147,27 @@
         }
       ],
       "kind": "product",
-      "price": null,
-      "currency": null
+      "price": 47,
+      "currency": "USD"
     },
     {
       "slug": "magnetic-confidence",
       "name": "Magnetic Confidence",
-      "eyebrow": "Dale espacio a lo que quieres decir.",
-      "lead": "Grabaste el video donde presentas tu trabajo. Te gustaba hasta que imaginaste a una conocida viéndolo. Lo borraste, y esa semana nadie se enteró de lo que ofrecías. Con audios y ejercicios de autoconcepto trabajas ese miedo a ser vista y practicas sostener lo que quieres decir, aun cuando te sientas expuesta.",
+      "eyebrow": "Construye una seguridad que no dependa de nadie",
+      "lead": "Tienes una idea increíble, pero antes de compartirla necesitas saber qué opinan los demás. Quieres cobrar más, pero te preocupa que alguien piense que estás exagerando. Entras a una habitación y, en lugar de disfrutar el momento, estás pendiente de cómo te perciben. Magnetic Confidence es una experiencia de transformación del autoconcepto que, a través de audios y ejercicios, te ayudará a reconocer tu valor, confiar en tu criterio y desarrollar la seguridad necesaria para expresarte, ocupar espacio y dejar de pedir permiso para ser quien quieres ser.",
       "expandedBody": [
-        "Tienes algo que compartir y te gusta cómo suena, hasta que imaginas quién podría verlo. Entonces corriges de más, lo guardas o decides que mejor será otro día. El miedo a ser vista puede aparecer incluso cuando conoces bien tu trabajo.",
-        "Con audios y ejercicios de autoconcepto, Magnetic Confidence te invita a mirar qué crees de ti en esos momentos y a practicar cómo sostener tu mensaje. La práctica se lleva a situaciones reales en las que quieres mostrarte, hablar o presentar lo que haces."
+        "Tienes una idea increíble, pero antes de compartirla necesitas saber qué opinan los demás. Quieres cobrar más, pero te preocupa que alguien piense que estás exagerando. Entras a una habitación y, en lugar de disfrutar el momento, estás pendiente de cómo te perciben.",
+        "Magnetic Confidence es una experiencia de transformación del autoconcepto que, a través de audios y ejercicios, te ayudará a reconocer tu valor, confiar en tu criterio y desarrollar la seguridad necesaria para expresarte, ocupar espacio y dejar de pedir permiso para ser quien quieres ser."
       ],
       "intendedAudience": [
-        "Borras o pospones contenido por imaginar lo que otras personas pensarán.",
-        "Te cuesta presentar tu trabajo aun cuando sabes lo que quieres comunicar.",
-        "Quieres practicar cómo expresarte cuando te sientes expuesta."
+        "Buscas la aprobación de otras personas antes de compartir tus ideas.",
+        "Te cuesta cobrar más o expresar tu valor con seguridad.",
+        "Quieres confiar en tu criterio y dejar de pedir permiso para ser quien quieres ser."
       ],
       "queTrabajas": [
-        "Las ideas sobre ti que aparecen cuando vas a mostrarte.",
-        "El miedo a ser vista y a la opinión de otras personas.",
-        "La práctica de sostener lo que quieres comunicar."
+        "Tu autoconcepto y el reconocimiento de tu valor.",
+        "La confianza en tu criterio al tomar decisiones.",
+        "La seguridad para expresarte y ocupar espacio."
       ],
       "incluye": [
         "Audios.",
@@ -185,7 +185,7 @@
       "faqs": [
         {
           "question": "¿Solo sirve para publicar en redes?",
-          "answer": "Las redes son un ejemplo. El trabajo se centra en el miedo a ser vista y en sostener lo que quieres decir cuando te sientes expuesta."
+          "answer": "No. Se enfoca en tu autoconcepto y en la seguridad para compartir ideas, expresar tu valor y confiar en tu criterio en situaciones cotidianas."
         },
         {
           "question": "¿Qué voy a encontrar?",
@@ -197,17 +197,17 @@
         }
       ],
       "kind": "product",
-      "price": null,
-      "currency": null
+      "price": 47,
+      "currency": "USD"
     },
     {
       "slug": "manifestation-planner",
       "name": "Manifestation Planner",
-      "eyebrow": "Ponle fecha a lo que quieres construir.",
-      "lead": "Escribiste tus metas en enero, pero abres tu calendario y ninguna tiene espacio esta semana. En esta agenda digital conectas cada meta con un hábito y una acción que puedas poner en fecha.",
+      "eyebrow": "Convierte tus deseos en resultados.",
+      "lead": "Tienes una lista enorme de cosas que quieres manifestar, un tablero de Pinterest lleno de inspiración y mil ideas sobre lo que quieres hacer con tu vida, pero cuando empieza el día no sabes exactamente qué hacer para acercarte a todo eso. Manifestation Planner conecta tus deseos con tu identidad, tus decisiones y tus acciones diarias. Una agenda digital diseñada para convertir tu visión en un plan concreto, ayudarte a mantener el enfoque y avanzar intencionalmente hacia la vida que quieres crear.",
       "expandedBody": [
-        "Tus metas necesitan encontrarse con tu semana. Cuando todo lo urgente ocupa el calendario, aquello que deseas puede seguir siendo una buena intención que revisas solo de vez en cuando.",
-        "Esta agenda digital te propone conectar cada meta con un hábito y una acción que puedas poner en fecha. Trabajas con el espacio real que tienes para empezar a darle continuidad a lo que importa para ti."
+        "Tienes una lista enorme de cosas que quieres manifestar, un tablero de Pinterest lleno de inspiración y mil ideas sobre lo que quieres hacer con tu vida, pero cuando empieza el día no sabes exactamente qué hacer para acercarte a todo eso.",
+        "Manifestation Planner conecta tus deseos con tu identidad, tus decisiones y tus acciones diarias. Una agenda digital diseñada para convertir tu visión en un plan concreto, ayudarte a mantener el enfoque y avanzar intencionalmente hacia la vida que quieres crear."
       ],
       "intendedAudience": [
         "Tienes metas claras, pero rara vez aparecen en tu calendario.",
@@ -246,17 +246,17 @@
         }
       ],
       "kind": "product",
-      "price": null,
-      "currency": null
+      "price": 27,
+      "currency": "USD"
     },
     {
       "slug": "the-morning-ritual",
       "name": "The Morning Ritual",
-      "eyebrow": "Empieza el día con una intención propia.",
-      "lead": "Crea tu rutina de manifestación antes de abrir los mensajes del día. Con una meditación imaginas una escena que quieres vivir, eliges una afirmación que te ayude a sostenerla y usas el journaling para decidir qué puedes hacer hoy en esa dirección.",
+      "eyebrow": "Diseña tu energía antes de comenzar el día",
+      "lead": "Abres los ojos, tomas el celular y, antes de levantarte de la cama, ya estás pensando en pendientes, mensajes, problemas y en todo lo que tienes que resolver. Ni siquiera ha empezado tu día y tu atención ya está en todas partes menos en ti. The Morning Ritual es una experiencia matutina de meditaciones, afirmaciones y journaling diseñada para ayudarte a elegir cómo quieres sentirte, dirigir tu atención hacia lo que quieres crear y comenzar cada mañana conectada con la mujer que estás eligiendo ser. Y así manifestar siempre desde tu mejor versión.",
       "expandedBody": [
-        "Antes de que los mensajes te digan qué atender, puedes darte un momento para recordar qué quieres vivir. Ese espacio al inicio del día te permite elegir con qué intención quieres entrar en lo que sigue.",
-        "The Morning Ritual conecta una meditación, una afirmación y una práctica de journaling. Imaginas una escena que quieres vivir y aterrizas esa intención en algo que puedes hacer hoy."
+        "Abres los ojos, tomas el celular y, antes de levantarte de la cama, ya estás pensando en pendientes, mensajes, problemas y en todo lo que tienes que resolver. Ni siquiera ha empezado tu día y tu atención ya está en todas partes menos en ti.",
+        "The Morning Ritual es una experiencia matutina de meditaciones, afirmaciones y journaling diseñada para ayudarte a elegir cómo quieres sentirte, dirigir tu atención hacia lo que quieres crear y comenzar cada mañana conectada con la mujer que estás eligiendo ser. Y así manifestar siempre desde tu mejor versión."
       ],
       "intendedAudience": [
         "Sueles empezar el día respondiendo a lo que otras personas necesitan.",
@@ -264,13 +264,14 @@
         "Buscas conectar una intención con una acción para ese mismo día."
       ],
       "queTrabajas": [
-        "Una escena que represente lo que quieres vivir.",
-        "Una afirmación que te ayude a sostener tu intención.",
-        "Una acción posible para llevar esa intención al día."
+        "La energía y la intención con las que comienzas el día.",
+        "La dirección de tu atención hacia lo que quieres crear.",
+        "La conexión con la mujer que estás eligiendo ser."
       ],
       "incluye": [
-        "Meditación.",
-        "Práctica de afirmaciones y journaling."
+        "Meditaciones.",
+        "Afirmaciones.",
+        "Journaling."
       ],
       "howToUse": [
         "Escucha la meditación e imagina una escena que quieres vivir.",
@@ -296,66 +297,67 @@
         }
       ],
       "kind": "product",
-      "price": null,
-      "currency": null
+      "price": 27,
+      "currency": "USD"
     },
     {
       "slug": "the-night-reset",
       "name": "The Night Reset",
-      "eyebrow": "Dale un cierre al día.",
-      "lead": "Cierras la laptop, pero en la cama vuelves a abrir las ventas del día. Una cifra basta para que empieces a rehacer mañana entero en tu cabeza. Estos audios nocturnos de relajación, visualización y afirmaciones te dan una práctica de cierre para dejar el negocio por hoy y descansar.",
+      "eyebrow": "Convierte tus noches en un ritual de transformación personal.",
+      "lead": "Imagina despertar sintiéndote cada vez más segura de ti misma, más merecedora de la vida que deseas y con una mentalidad abierta a recibir más. The Night Reset es una colección de audios de reprogramación subconsciente diseñados para acompañarte mientras duermes y ayudarte a transformar las creencias limitantes y resistencias internas relacionadas con el dinero, el merecimiento, el autoconcepto y el amor propio. Sin añadir otra tarea a tu rutina, simplemente presiona play y convierte tus noches en un ritual de transformación personal.",
       "expandedBody": [
-        "El trabajo puede terminar en la pantalla y seguir abierto en tu cabeza. Una cifra, un pendiente o una conversación bastan para llevarte otra vez a lo que necesitas resolver mañana.",
-        "The Night Reset propone una práctica nocturna con audios de relajación, visualización y afirmaciones. Un espacio para cerrar el día y acompañar la transición entre lo que hiciste y tu momento de descanso."
+        "Imagina despertar sintiéndote cada vez más segura de ti misma, más merecedora de la vida que deseas y con una mentalidad abierta a recibir más.",
+        "The Night Reset es una colección de audios de reprogramación subconsciente diseñados para acompañarte mientras duermes y ayudarte a transformar las creencias limitantes y resistencias internas relacionadas con el dinero, el merecimiento, el autoconcepto y el amor propio. Sin añadir otra tarea a tu rutina, simplemente presiona play y convierte tus noches en un ritual de transformación personal."
       ],
       "intendedAudience": [
-        "Sigues revisando el negocio o sus pendientes cuando ya terminó tu jornada.",
-        "Te descubres organizando el día siguiente mientras intentas descansar.",
-        "Quieres incorporar una práctica de cierre a tu noche."
+        "Quieres incorporar audios de reprogramación subconsciente a tu descanso.",
+        "Buscas trabajar creencias relacionadas con dinero, merecimiento, autoconcepto y amor propio.",
+        "Prefieres una práctica nocturna que acompañe tu sueño sin añadir otra tarea a tu rutina."
       ],
       "queTrabajas": [
-        "La transición entre el tiempo de trabajo y el descanso.",
-        "Un momento de relajación y visualización al cerrar el día.",
-        "La práctica de dejar los pendientes de trabajo por hoy."
+        "Las creencias y resistencias internas relacionadas con el dinero y el merecimiento.",
+        "Tu autoconcepto y la forma en que te relacionas contigo misma.",
+        "El amor propio y la apertura a la vida que deseas."
       ],
       "incluye": [
-        "Audios nocturnos de relajación, visualización y afirmaciones."
+        "Colección de audios nocturnos de reprogramación subconsciente.",
+        "Relajación, visualización y afirmaciones."
       ],
       "howToUse": [
-        "Elige un momento de tu noche para dar por terminada la jornada.",
-        "Sigue los audios de relajación, visualización y afirmaciones.",
-        "Usa la práctica como una señal de cierre antes de descansar."
+        "Elige un audio de la colección al prepararte para dormir.",
+        "Presiona play y deja que acompañe tu descanso a un volumen cómodo.",
+        "Integra la escucha a tu rutina nocturna, sin añadir una actividad que debas completar despierta."
       ],
       "cta": {
-        "label": "Quiero crear mi cierre del día",
+        "label": "Quiero transformar mis noches",
         "type": "purchase"
       },
       "faqs": [
         {
           "question": "¿Qué tipo de contenido incluye?",
-          "answer": "Audios nocturnos de relajación, visualización y afirmaciones."
+          "answer": "Una colección de audios nocturnos de reprogramación subconsciente con relajación, visualización y afirmaciones."
         },
         {
-          "question": "¿Cuál es la intención de esta práctica?",
-          "answer": "Acompañar el cierre del día y la transición entre el trabajo y el descanso."
+          "question": "¿Qué temas trabaja?",
+          "answer": "Creencias y resistencias internas relacionadas con el dinero, el merecimiento, el autoconcepto y el amor propio."
         },
         {
           "question": "¿En qué momento lo uso?",
-          "answer": "En tu rutina nocturna, cuando quieras dejar por hoy el negocio y sus pendientes."
+          "answer": "Los audios están diseñados para acompañarte mientras duermes. Puedes iniciar la reproducción al prepararte para descansar."
         }
       ],
       "kind": "product",
-      "price": null,
-      "currency": null
+      "price": 57,
+      "currency": "USD"
     },
     {
       "slug": "the-vision-board-method",
       "name": "The Vision Board Method",
-      "eyebrow": "Haz que tus imágenes tengan dirección.",
-      "lead": "El tablero del año pasado sigue frente a tu escritorio. Pusiste una foto que representaba trabajar por tu cuenta, pero al verla hoy te cuesta nombrar un paso que diste hacia eso. En este taller grabado usas las plantillas para darle a cada imagen un significado, una decisión y una acción con fecha. Tu tablero te sirve también el lunes que tienes que elegir por dónde empezar.",
+      "eyebrow": "Diseña una visión que se convierta en realidad.",
+      "lead": "Cada año guardas imágenes de la casa, los viajes, el cuerpo, la pareja y el estilo de vida que quieres tener. Haces tu vision board, lo ves durante meses y muchas de esas imágenes siguen siendo exactamente eso: imágenes. The Vision Board Method te enseña a transformar tus deseos en una visión clara, conectarlos con la identidad de la mujer que quieres ser y traducirlos en decisiones y acciones concretas. Un taller guiado con plantillas para diseñar una vida que no solamente te encante imaginar, sino que también sepas cómo comenzar a construir.",
       "expandedBody": [
-        "Una imagen puede emocionarte y seguir sin decirte por dónde empezar. Para que tu tablero dialogue con tu vida, necesitas reconocer qué significa cada elección y cómo quieres llevarla a una decisión.",
-        "En este taller grabado trabajas con plantillas para conectar cada imagen con un significado, una decisión y una acción con fecha. Tu visión se convierte en una referencia a la que puedes volver cuando toca elegir qué hacer."
+        "Cada año guardas imágenes de la casa, los viajes, el cuerpo, la pareja y el estilo de vida que quieres tener. Haces tu vision board, lo ves durante meses y muchas de esas imágenes siguen siendo exactamente eso: imágenes.",
+        "The Vision Board Method te enseña a transformar tus deseos en una visión clara, conectarlos con la identidad de la mujer que quieres ser y traducirlos en decisiones y acciones concretas. Un taller guiado con plantillas para diseñar una vida que no solamente te encante imaginar, sino que también sepas cómo comenzar a construir."
       ],
       "intendedAudience": [
         "Has creado tableros de visión que después dejaste de consultar.",
@@ -395,27 +397,27 @@
         }
       ],
       "kind": "product",
-      "price": null,
-      "currency": null
+      "price": 47,
+      "currency": "USD"
     },
     {
       "slug": "higher-self-journal",
       "name": "Higher Self Journal",
-      "eyebrow": "Lleva tu próxima versión a tus conversaciones de hoy.",
-      "lead": "A las nueve decides que hoy vas a respetar tu hora de salida. A las siete entra un «¿me lo puedes mandar hoy?» y ya estás abriendo la laptop. Con las preguntas de mañana y noche ensayas qué contestaría la mujer que quieres ser y revisas las palabras que de verdad usaste. Al día siguiente tienes algo concreto que practicar.",
+      "eyebrow": "Haz de tu nueva identidad una práctica diaria.",
+      "lead": "Puedes visualizar perfectamente a tu versión más exitosa, segura y abundante, pero cuando llega el momento de tomar una decisión difícil, poner un límite o hacer algo que te da miedo, vuelves a responder como siempre. Higher Self Journal te ayuda a cerrar la distancia entre la mujer que imaginas y la mujer que eres en tu día a día. Un diario guiado con preguntas de mañana y noche para reconocer tus patrones, fortalecer tu autoconcepto y practicar diariamente las decisiones, pensamientos y comportamientos de tu nueva identidad.",
       "expandedBody": [
-        "Puedes tener muy claro cómo quieres responder y descubrir, al final del día, que volviste a hacer lo de siempre. Entre tu intención y una conversación real aparecen hábitos que vale la pena observar.",
-        "Higher Self Journal utiliza preguntas de mañana y noche para acompañar ese trabajo. Primero ensayas cómo respondería la mujer que quieres ser; después revisas qué dijiste y qué quieres practicar al día siguiente."
+        "Puedes visualizar perfectamente a tu versión más exitosa, segura y abundante, pero cuando llega el momento de tomar una decisión difícil, poner un límite o hacer algo que te da miedo, vuelves a responder como siempre.",
+        "Higher Self Journal te ayuda a cerrar la distancia entre la mujer que imaginas y la mujer que eres en tu día a día. Un diario guiado con preguntas de mañana y noche para reconocer tus patrones, fortalecer tu autoconcepto y practicar diariamente las decisiones, pensamientos y comportamientos de tu nueva identidad."
       ],
       "intendedAudience": [
-        "Te propones límites que te cuesta sostener cuando alguien te pide algo.",
-        "Quieres observar cómo se expresa tu identidad en conversaciones reales.",
-        "Buscas una práctica escrita que conecte intención y revisión del día."
+        "Imaginas tu versión más segura y abundante, pero vuelves a responder como siempre.",
+        "Quieres reconocer tus patrones al tomar decisiones, poner límites o afrontar algo que te da miedo.",
+        "Buscas practicar tu nueva identidad con preguntas de mañana y noche."
       ],
       "queTrabajas": [
-        "La forma en que quieres responder desde tu identidad elegida.",
-        "Las palabras y decisiones que realmente usaste durante el día.",
-        "Una situación concreta para practicar de nuevo mañana."
+        "Los patrones que aparecen en tus decisiones cotidianas.",
+        "Tu autoconcepto y la identidad que quieres fortalecer.",
+        "Los pensamientos, comportamientos y decisiones de tu nueva versión."
       ],
       "incluye": [
         "Journal con preguntas de mañana y noche."
@@ -444,35 +446,35 @@
         }
       ],
       "kind": "product",
-      "price": null,
-      "currency": null
+      "price": 27,
+      "currency": "USD"
     },
     {
       "slug": "rich-girl-mindset",
       "name": "Rich Girl Mindset",
-      "eyebrow": "Escucha lo que te dices antes de presentar tu valor.",
-      "lead": "«No lo van a pagar». Todavía nadie ha visto tu propuesta y tú ya le bajaste al precio. En este curso revisas cómo el merecimiento y tus creencias sobre el dinero intervienen cuando pones una tarifa, ofreces un descuento o decides cuánto pedir. Trabajas en sostener el valor de tu trabajo al presentar una oferta.",
+      "eyebrow": "Desarrolla una identidad financiera expansiva.",
+      "lead": "Quieres ganar mucho más dinero, viajar cuando quieras, comprar lo que te gusta sin culpa y tener la libertad de decidir cómo vivir. Pero cuando aparece la oportunidad de cobrar más, invertir en ti, negociar o aspirar a algo más grande, empiezas a cuestionar si realmente puedes, si lo mereces o si estás pidiendo demasiado. Rich Girl Mindset es una experiencia de transformación de identidad financiera diseñada para expandir tu percepción de lo que es posible para ti, cuestionar tus límites económicos y desarrollar la mentalidad y la seguridad de una mujer que se permite generar, recibir y construir riqueza.",
       "expandedBody": [
-        "A veces el primer descuento ocurre antes de enviar una propuesta. Anticipas una objeción y ajustas tu tarifa sin haber tenido la conversación. Esa decisión puede decir mucho sobre lo que crees que puedes pedir y recibir.",
-        "En este curso revisas cómo el merecimiento y tus creencias sobre el dinero participan cuando pones una tarifa, ofreces un descuento o presentas una oferta. El foco está en reconocer esas respuestas y practicar sostener el valor de tu trabajo."
+        "Quieres ganar mucho más dinero, viajar cuando quieras, comprar lo que te gusta sin culpa y tener la libertad de decidir cómo vivir. Pero cuando aparece la oportunidad de cobrar más, invertir en ti, negociar o aspirar a algo más grande, empiezas a cuestionar si realmente puedes, si lo mereces o si estás pidiendo demasiado.",
+        "Rich Girl Mindset es una experiencia de transformación de identidad financiera diseñada para expandir tu percepción de lo que es posible para ti, cuestionar tus límites económicos y desarrollar la mentalidad y la seguridad de una mujer que se permite generar, recibir y construir riqueza."
       ],
       "intendedAudience": [
-        "Bajas tus precios antes de saber qué piensa la otra persona.",
-        "Te incomoda decir cuánto cobras o pedir lo que deseas recibir.",
-        "Quieres revisar las creencias que llevas a tus conversaciones comerciales."
+        "Quieres generar más dinero y tener más libertad para decidir cómo vivir.",
+        "Te cuestionas si mereces cobrar más, negociar o aspirar a algo más grande.",
+        "Buscas expandir tu percepción de lo que es posible para ti económicamente."
       ],
       "queTrabajas": [
-        "El merecimiento y las ideas sobre cuánto puedes pedir.",
-        "Los motivos que aparecen cuando decides ofrecer un descuento.",
-        "La manera de sostener el valor de tu trabajo al presentar una oferta."
+        "Tu identidad financiera y tu percepción de lo que es posible.",
+        "Los límites económicos y las creencias sobre merecimiento.",
+        "La seguridad para generar, recibir y construir riqueza."
       ],
       "incluye": [
-        "Curso sobre merecimiento y creencias relacionadas con el dinero."
+        "Curso sobre mentalidad, merecimiento y tu relación con el dinero."
       ],
       "howToUse": [
-        "Parte de una tarifa, propuesta o conversación comercial real.",
-        "Revisa qué creencias intervienen cuando decides cuánto pedir.",
-        "Lleva lo trabajado a la forma en que presentas tu siguiente oferta."
+        "Identifica una aspiración económica y las ideas que aparecen al imaginarla.",
+        "Trabaja con el curso para cuestionar tus límites y creencias de merecimiento.",
+        "Lleva esa reflexión a una decisión concreta al cobrar, invertir en ti o negociar."
       ],
       "cta": {
         "label": "Quiero explorar Rich Girl Mindset",
@@ -480,21 +482,21 @@
       },
       "faqs": [
         {
-          "question": "¿En qué situaciones se enfoca el curso?",
-          "answer": "En poner una tarifa, ofrecer un descuento, decidir cuánto pedir y presentar una oferta."
+          "question": "¿En qué se enfoca el curso?",
+          "answer": "En transformar tu identidad financiera, expandir lo que crees posible para ti y desarrollar la seguridad para generar, recibir y construir riqueza."
         },
         {
           "question": "¿Qué voy a trabajar sobre el dinero?",
-          "answer": "Cómo el merecimiento y tus creencias sobre el dinero intervienen en la valoración y presentación de tu trabajo."
+          "answer": "Tus límites económicos, el merecimiento y las creencias que aparecen cuando quieres cobrar más, invertir en ti, negociar o aspirar a algo más grande."
         },
         {
           "question": "¿Qué lo distingue de Money Rewire?",
-          "answer": "Money Rewire parte de tus ideas sobre generar y recibir dinero. Rich Girl Mindset se enfoca en cómo esas creencias aparecen al poner precios, ofrecer descuentos y presentar una oferta."
+          "answer": "Money Rewire reúne audios y ejercicios para trabajar creencias inconscientes sobre el dinero. Rich Girl Mindset es un curso enfocado en tu identidad financiera y en ampliar tu percepción de lo que es posible para ti."
         }
       ],
       "kind": "product",
-      "price": null,
-      "currency": null
+      "price": 67,
+      "currency": "USD"
     },
     {
       "slug": "el-alquimista",

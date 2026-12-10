@@ -7,7 +7,7 @@
     let count = 0;
     cards.forEach(card => { card.hidden = button.dataset.filter !== 'Todos' && card.dataset.category !== button.dataset.filter; if (!card.hidden) count++; });
     const label = document.querySelector('[data-catalog-count]');
-    if (label) label.textContent = `${count} ${count === 1 ? 'producto digital' : 'productos digitales'}`;
+    if (label) label.textContent = `${count} ${count === 1 ? 'PROGRAMA' : 'PROGRAMAS'}`;
   }));
   const frame = document.querySelector('[data-contact-form]');
   if (frame) {

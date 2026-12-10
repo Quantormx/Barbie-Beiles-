@@ -1,8 +1,8 @@
 # Universo Delulu: estado del carrito y activación de cobros
 
-Fecha: 9 de diciembre de 2026.
+Actualizado: 10 de diciembre de 2026.
 
-El usuario eligió una tienda propia con carrito, Mercado Pago y una versión de revisión mientras define los precios de los diez productos nuevos. El catálogo y el carrito son funcionales; el cobro permanece inactivo. No se configuraron credenciales, no se crearon transacciones y no se simularon compras aprobadas.
+El usuario eligió una tienda propia con carrito y Mercado Pago. El 10 de diciembre aprobó los precios visibles en USD del documento de landing vol.3, incluido Magnetic Confidence a USD 47. Estos precios ya están en `source-material/products-expanded.json` y `ecosistema/catalog.json`. El catálogo y el carrito son funcionales; el cobro permanece inactivo. No se configuraron credenciales, no se crearon transacciones y no se simularon compras aprobadas.
 
 ## Implementación actual
 
@@ -17,7 +17,7 @@ El usuario eligió una tienda propia con carrito, Mercado Pago y una versión de
 
 ## Información y trabajo pendiente para venta real
 
-1. Aprobar precios y moneda de cobro. El contenido comercial existente utiliza USD; para una cuenta mexicana se debe confirmar la configuración admitida por Mercado Pago antes de decidir precios MXN. No aplicar un tipo de cambio supuesto.
+1. Confirmar la moneda y configuración de cobro de Mercado Pago. Los precios comerciales visibles están aprobados en USD; para una cuenta mexicana se debe confirmar la configuración admitida antes de decidir precios MXN. No aplicar un tipo de cambio supuesto.
 2. Conectar la aplicación/cuenta de Mercado Pago mediante un proceso seguro de credenciales. Nunca pegar tokens en archivos, frontend ni historial de comandos.
 3. Implementar pedidos persistentes, asociación de cada preferencia al pedido, verificación de notificaciones y entrega de cada producto digital. Falta definir dónde se alojan los materiales y cómo recibe acceso cada compradora.
 4. Implementar un webhook autenticado con la firma `x-signature` y verificar el recurso de pago desde el servidor. Validar estado aprobado, vendedor, moneda, importe, referencias y productos contra el pedido guardado; procesar idempotentemente. Gestionar actualizaciones/reembolsos sin confiar en parámetros del navegador.
