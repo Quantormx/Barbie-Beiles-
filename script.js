@@ -13,42 +13,6 @@ let swipeX=0;carousel.addEventListener('touchstart',e=>{swipeX=e.changedTouches[
 const menuButton=document.querySelector('.menu-toggle'),menu=document.getElementById('mobile-menu');menuButton.addEventListener('click',()=>{const open=menu.classList.toggle('open');menuButton.setAttribute('aria-expanded',String(open));menuButton.setAttribute('aria-label',open?'Cerrar menú':'Abrir menú')});menu.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{menu.classList.remove('open');menuButton.setAttribute('aria-expanded','false');menuButton.setAttribute('aria-label','Abrir menú')}));
 document.querySelectorAll('.faq details').forEach(d=>d.addEventListener('toggle',()=>{if(d.open)document.querySelectorAll('.faq details').forEach(other=>{if(other!==d)other.open=false})}));
 
-
-
-// Preserve the live site's 59-minute per-visitor deadline and storage key.
-// Never extend an existing (including expired) deadline on page reload.
-const storageKey = 'el_alquimista_offer_deadline_v1';
-const duration = 59 * 60 * 1000;
-let deadline;
-try {
-  deadline = Number(localStorage.getItem(storageKey));
-  if (!Number.isFinite(deadline) || deadline <= 0) {
-    deadline = Date.now() + duration;
-    localStorage.setItem(storageKey, String(deadline));
-  }
-} catch (_) { deadline = Date.now() + duration; }
-const clockCells = ['days','hours','minutes','seconds'].map(id => document.getElementById(id));
-clockCells.forEach(cell => cell.addEventListener('animationend', () => cell.classList.remove('is-ticking')));
-function updateCountdown(animate = true) {
-  const remaining = Math.max(0, Math.ceil((deadline - Date.now()) / 1000));
-  const values = [Math.floor(remaining / 86400), Math.floor(remaining % 86400 / 3600), Math.floor(remaining % 3600 / 60), remaining % 60];
-  clockCells.forEach((cell, i) => {
-    const value = String(values[i]).padStart(2, '0');
-    if (cell.textContent === value) return;
-    cell.textContent = value;
-    cell.classList.remove('is-ticking');
-    if (animate) { void cell.offsetWidth; cell.classList.add('is-ticking'); }
-  });
-  if (remaining === 0) {
-    document.getElementById('countdown-label').textContent = 'El tiempo de esta oferta terminó';
-    document.querySelector('.countdown').classList.add('is-expired');
-  }
-  return remaining;
-}
-updateCountdown(false);
-const clockInterval = window.setInterval(() => { if (updateCountdown() === 0) window.clearInterval(clockInterval); }, 1000);
-document.addEventListener('visibilitychange', () => { if (!document.hidden) updateCountdown(false); });
-
   const measurementId = document.querySelector('meta[name="ga4-measurement-id"]')?.content.trim();
   if (/^G-[A-Z0-9]+$/i.test(measurementId || '')) {
     window.dataLayer = window.dataLayer || [];

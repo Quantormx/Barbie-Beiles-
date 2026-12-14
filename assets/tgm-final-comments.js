@@ -189,7 +189,6 @@
     const grid=includes.querySelector('.includes');
     if(grid){
       grid.classList.add('tgm-final-includes-grid');
-      const visual=document.createElement('figure');visual.className='tgm-final-materials-visual';visual.innerHTML='<img src="/assets/tgm-materials-mockup.svg" alt="Mockups de módulos, workbooks, coaching, audios, prácticas y comunidad de The Guide Method">';grid.insertAdjacentElement('beforebegin',visual);
       const iconTypes=['modules','workbook','coaching','breath','audio','hypnosis','meditation','writing','ritual','playlist','toolbox','community'];
       [...grid.querySelectorAll('.include')].forEach((card,index)=>{card.classList.add('tgm-final-include-card');const heading=card.querySelector('h3');if(!heading)return;const text=heading.textContent.replace(/^\s*[^\p{L}\p{N}]*/u,'').trim();heading.innerHTML=`<span class="tgm-final-sticker">${svgIcon(iconTypes[index])}</span><span>${text}</span>`;});
     }
