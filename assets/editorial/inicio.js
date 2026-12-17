@@ -66,9 +66,9 @@ drawer.onclick=e=>{if(e.target.closest('a')||e.clientX>drawer.getBoundingClientR
 document.querySelectorAll('details.mobile-menu').forEach(menu=>{document.addEventListener('click',e=>{if(!menu.contains(e.target))menu.open=false})});
 })();
 (() => {
-const modal=document.getElementById("bb-pictures"), $=q=>modal.querySelector(q),photos=['/assets/editorial/portada-BB_01_Gesto.webp','/assets/editorial/portada-BB_02_Mirada.webp','/assets/editorial/portada-BB_03_Sonrisa.webp'],alts=["Bárbara con las manos a la altura de los hombros y la mirada hacia un lado","Primer plano de Bárbara mirando a cámara","Bárbara sonriendo con una mano bajo el mentón"];
+const modal=document.getElementById("bb-pictures"), $=q=>modal.querySelector(q),photos=['/assets/editorial/ceo-gesto.webp','/assets/editorial/ceo-mirada.webp','/assets/editorial/ceo-sonrisa.webp'],alts=["Bárbara con las manos a la altura de los hombros y la mirada hacia un lado","Primer plano de Bárbara mirando a cámara","Bárbara sonriendo con una mano bajo el mentón"];
 let pos=0,touch=null;
-const set=i=>{pos=(i+photos.length)%photos.length;$('.photo-large').src=photos[pos];$('.photo-large').alt="CEO del Universo · "+alts[pos];$('.view-controls span').textContent="0"+(pos+1)+" / 03"};
+const set=i=>{pos=(i+photos.length)%photos.length;$('.photo-large').dataset.slide=pos;$('.photo-large').src=photos[pos];$('.photo-large').alt="CEO del UNIVERSO · "+alts[pos];$('.view-controls span').textContent="0"+(pos+1)+" / 03"};
 for(const btn of document.querySelectorAll('#podcast [data-portrait]')) btn.addEventListener('click',()=>{set(+btn.dataset.portrait);modal.showModal()});
 $('.view-next').onclick=()=>set(pos+1);$('.view-prev').onclick=()=>set(pos-1);$('.view-close').onclick=()=>modal.close();
 modal.addEventListener('click',e=>{if(e.target===modal)modal.close()});

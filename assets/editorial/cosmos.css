@@ -1,0 +1,120 @@
+/* COSMOS · La primera luz */
+#bb-cosmos.cos-film {
+  padding:clamp(54px,6.2vw,116px) 0;
+  isolation:isolate;position:relative;overflow:hidden; color:#f6faff;
+  background:radial-gradient(ellipse 55% 92% at 80% 28%,#46637e 0%,#213d57 38%,#0d2339 75%,transparent 100%),linear-gradient(164deg,#10283e,#08182a 54%,#04101f);
+}
+#bb-cosmos.cos-film::before{content:"";position:absolute;inset:0;pointer-events:none;z-index:-1;
+ background:radial-gradient(ellipse 60% 12% at 71% 101%,#42698d52,transparent),linear-gradient(180deg,transparent 67%,#000e1c80)}
+#bb-cosmos.cos-film .cos-inner {display:grid;grid-template-columns:43% 51%;gap:6%;width:min(87%,1350px);align-items:center;margin:auto}
+#bb-cosmos.cos-film .cos-copy{margin:0;position:relative;max-width:none;min-width:0;container-type:inline-size}
+#bb-cosmos.cos-film .cos-label{color:#e1eefc;margin:0;letter-spacing:.21em;line-height:1.3;font:700 clamp(11px,.86vw,14px)/1.25 'Josefin Sans',sans-serif!important;}
+#bb-cosmos.cos-film .cos-label::before{width:1.85em;height:1px;background:#c7e0f6}
+#bb-cosmos.cos-film #bb-cosmos-title{position:relative;display:block;line-height:0;width:100%;margin:6.6% 0 8.3%;height:auto}
+#bb-cosmos .cos-emblem{display:block;width:109%;max-width:none;height:auto;margin:-2% 0 0 -4.7%;aspect-ratio:2;mix-blend-mode:screen;
+}
+#bb-cosmos.cos-film #bb-cosmos-title{margin-top:-3%;margin-bottom:-2%}
+#bb-cosmos.cos-film .cos-headline {margin:0 0 14px;color:#fff;font:700 clamp(18px,4.7cqi,29px)/1.05 'Josefin Sans',sans-serif!important;letter-spacing:.12em}
+#bb-cosmos.cos-film .cos-text{color:#e1edf6;max-width:38ch;margin:0;line-height:1.65;font-size:clamp(15px,1.22vw,19px);text-wrap:pretty}
+#bb-cosmos .cos-links{display:flex;gap:15px clamp(16px,2vw,31px);flex-wrap:wrap;align-items:center;margin-top:clamp(24px,2.8vw,38px)}
+#bb-cosmos .cos-links a{font:700 clamp(11px,.91vw,14px)/1 'Josefin Sans',sans-serif!important;text-decoration:none;letter-spacing:.065em;text-transform:uppercase;display:inline-flex;justify-content:center;align-items:center;gap:10px;white-space:nowrap;transition:background .22s,color .22s,border-color .22s;min-height:48px}
+#bb-cosmos .cos-links [data-cosmos-open]{background:#f6faff;color:#0a2035;padding:3px 21px 0;border-radius:30px}
+#bb-cosmos .cos-links [data-cosmos-open]:hover{background:#d2ebff}
+#bb-cosmos [data-cosmos-open] svg{margin-top:-3px}
+#bb-cosmos [data-cosmos-open] span{margin:0 0 1px 2px;padding:2px 0 0 11px;border-left:1px solid #16395252;font-variant-numeric:tabular-nums;font-size:.94em}
+#bb-cosmos .cos-links .cos-cta{padding:3px 0 0;color:#fff;background:none;border-radius:0;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:5px;text-decoration-color:#bfd4e5b5}
+#bb-cosmos .cos-links .cos-cta:hover{color:#bfe6ff;text-decoration-color:currentColor}
+#bb-cosmos .cos-cta svg{width:14px;height:14px;margin:-3px 0 0 -5px}
+#bb-cosmos .cos-devices{display:grid;grid-template-columns:46% 46%;gap:5%;justify-content:center;align-items:start;max-width:628px;width:100%;position:relative;justify-self:end}
+#bb-cosmos .cos-screen{position:relative;min-width:0;margin:0;display:block;border-radius:14.15% / 8.25%;padding:3.05%;box-shadow:0 1px 2px #fff9 inset,0 16px 32px #0006,0 3px 3px #0009;
+  background:linear-gradient(139deg,#d1e0ec 2%,#444f59 10%,#a1b2c2 23%,#222d3e 56%,#9eaeba 85%,#1c273a 94%,#8493a5 100%)}
+#bb-cosmos .cos-screen::before{content:'';position:absolute;inset:1.1% 1.7%;border-radius:13.25% / 7.64%;background:#060c14;box-shadow:0 0 0 1px #0a1726}
+#bb-cosmos .cos-screen:first-child{margin-top:27%}
+#bb-cosmos .cos-screen img{position:relative;display:block;width:100%;height:auto;aspect-ratio:9/16;border-radius:11.4% / 6.5%;box-shadow:0 0 0 1px #0009}
+#bb-cosmos a:focus-visible,#cosmos-player button:focus-visible,#cosmos-player video:focus-visible{outline:2px solid #a2d2fa;outline-offset:4px}
+body:has(#cosmos-player[open]){overflow:hidden}
+#cosmos-player{padding:0;margin:auto;width:min(94vw,51.7vh);width:min(94vw,51.7dvh);max-height:96vh;max-height:96dvh;max-width:720px;background:#051422;border:0;color:#fff;border-radius:14px;box-shadow:0 22px 85px #000a;overflow:hidden}
+#cosmos-player::backdrop{background:#020915db;backdrop-filter:blur(10px)}
+#cosmos-player video{width:100%;height:auto;display:block;aspect-ratio:9/16;object-fit:contain;max-height:95dvh}
+#cosmos-player .cos-x{position:absolute;top:10px;right:10px;display:grid;place-items:center;border-radius:50%;background:#061829a8;color:white;border:1px solid #fff7;width:44px;height:44px;cursor:pointer;padding:0;z-index:2}
+#cosmos-player .cos-x:hover{background:#061829}
+#cosmos-player .cos-fail{position:absolute;top:56%;margin:0 15%;width:70%;text-align:center;color:#fff;background:#061829db;border-radius:10px;padding:13px;font-size:14px}
+@media(max-width:1010px) and (min-width:761px){
+ #bb-cosmos.cos-film .cos-inner{width:91%;grid-template-columns:43% 53%;gap:4%}
+ #bb-cosmos .cos-links{gap:9px 14px}
+ #bb-cosmos .cos-links a{font-size:10.5px!important;gap:6px;min-height:45px}
+ #bb-cosmos .cos-links [data-cosmos-open]{padding-inline:15px}
+}
+@media(max-width:760px){
+ #bb-cosmos.cos-film{padding:52px 0 58px;background:radial-gradient(ellipse 94% 58% at 77% 74%,#3c5e7e 0%,#173049 56%,transparent 100%),linear-gradient(180deg,#0f273e,#041224)}
+ #bb-cosmos.cos-film .cos-inner{display:flex;flex-direction:column;gap:38px;width:min(90%,494px)}
+ #bb-cosmos.cos-film .cos-copy{width:100%;text-align:center}
+ #bb-cosmos.cos-film .cos-label,#bb-cosmos .cos-links{justify-content:center}
+ #bb-cosmos.cos-film .cos-label:after{content:'';width:1.85em;height:1px;background:#c7e0f6}
+ #bb-cosmos.cos-film #bb-cosmos-title{width:89%;margin:-2% auto -1%}
+ #bb-cosmos.cos-film .cos-text{font-size:14px;line-height:1.6;margin:auto;max-width:36ch;text-wrap:balance}
+ #bb-cosmos.cos-film .cos-headline{margin:0 auto 10px}
+ #bb-cosmos .cos-links{gap:12px 19px;margin-top:21px}
+ #bb-cosmos .cos-links a{font-size:11px!important;gap:7px;min-height:46px}
+ #bb-cosmos .cos-links [data-cosmos-open]{padding-inline:15px}
+ #bb-cosmos .cos-devices{width:min(100%,430px)}
+ #bb-cosmos .cos-screen{padding:3.55%}
+}
+@media(max-width:365px){
+ #bb-cosmos .cos-links{gap:5px 15px}
+ #bb-cosmos .cos-links a{font-size:10px!important;gap:5px}
+ #bb-cosmos .cos-links [data-cosmos-open]{padding-inline:11px}
+}
+
+#bb-cosmos .cos-emblem{-webkit-mask-composite:source-in;mask-composite:intersect;filter:contrast(1.43) saturate(.68) brightness(.98);
+ -webkit-mask-image:linear-gradient(to right,transparent,#000 3.6%,#000 96.4%,transparent),linear-gradient(transparent 8%,#000 33%,#000 66%,transparent 95%);
+ mask-image:linear-gradient(to right,transparent,#000 3.6%,#000 96.4%,transparent),linear-gradient(transparent 8%,#000 33%,#000 66%,transparent 95%)}
+#bb-cosmos.cos-film #bb-cosmos-title{margin-top:-3%;margin-bottom:0}
+@media(max-width:360px){#bb-cosmos.cos-film .cos-label{font-size:10px!important;letter-spacing:.145em}}
+/* Página independiente de la app */
+.header .brand:has(.ink-name){display:inline-flex;align-items:center;gap:.095em;line-height:1}
+.header .brand .ink-name{display:block;width:2.37em;height:auto;max-width:none}
+.header .head-inner{min-height:76px}
+.header .head-inner .main-nav,.header .head-inner .desktop-cta{font-size:13px;white-space:nowrap}
+.header .head-inner .mobile-nav summary::marker{content:""}
+@media(max-width:1120px) {
+ .header .head-inner .main-nav,.header .head-inner .desktop-cta{display:none}
+ .header .head-inner .mobile-nav{display:block}
+ .header .head-inner .mobile-nav summary{display:flex;align-items:center;gap:8px;cursor:pointer;color:var(--wine);padding:4px;min-height:44px;font-size:14px;list-style:none}
+ .header .head-inner .mobile-nav summary::before{content:"";width:17px;height:1.5px;background:currentColor;box-shadow:0 -5px currentColor,0 5px currentColor;margin-top:-3px}
+ .header .head-inner .mobile-nav[open] nav{position:absolute;right:1rem;top:100%;z-index:8;padding:12px 22px;display:grid;min-width:224px;background:var(--paper)}
+ .header .head-inner .mobile-nav nav a{display:flex;align-items:center;min-height:44px;font-size:13px;text-decoration:none}
+}
+
+/* Firma de cierre */
+#cierre.site-footer {padding:clamp(32px,4.3vw,71px) 0 clamp(21px,3.65vw,64px)}
+#cierre .footer-top{justify-content:center;align-items:center;padding:0 0 clamp(23px,2.6vw,45px)}
+#cierre .footer-links{width:100%;justify-content:space-between;text-align:center;color:var(--wine);letter-spacing:.08em;font-size:clamp(12px,1.04vw,17px)}
+#cierre .footer-bottom{border-color:#6c1b2438;align-items:center;color:var(--wine)}
+#cierre .footer-bottom span {font-size:clamp(10px,.89vw,14px);font-family:'Josefin Sans',sans-serif;font-weight:700;letter-spacing:.09em}
+#cierre .footer-bottom nav {align-items:center;justify-content:center;font-size:clamp(11px,.98vw,15px)}
+#cierre .footer-bottom nav a{display:flex;align-items:center;min-height:38px}
+#cierre .footer-bottom nav a:hover,#cierre .footer-links a:hover {color:var(--red)}
+#cierre .sign-area {width:100%;container-type:inline-size;line-height:1}
+#cierre .sign-area .brand {display:flex;align-items:center;color:var(--red);width:100%;justify-content:center;gap:.105em;letter-spacing:-.052em;font:400 19vw/1 Instrument,serif;font-size:22.65cqi;white-space:nowrap;text-transform:none;text-decoration:none}
+#cierre .sign-area .brand em {display:block;font:inherit}
+#cierre .sign-area .brand img{display:block;width:2.37em;max-width:none;height:auto}
+#cierre .sign-area{margin-top:clamp(17px,2.7vw,54px)}
+@media(max-width:930px) {
+ #cierre .footer-top .footer-links {gap:18px 28px;justify-content:center}
+ #cierre .footer-bottom{flex-direction:column;gap:9px;text-align:center}
+}
+@media(max-width:590px) {
+ #cierre .footer-top .footer-links{display:grid;grid-template-columns:1fr 1fr;text-align:left;gap:8px 16px;font-size:12px}
+ #cierre .footer-links a{display:flex;align-items:center;min-height:35px}
+ #cierre .footer-bottom{padding-top:24px}
+ #cierre .footer-bottom nav{gap:14px;flex-wrap:wrap}
+ #cierre .footer-bottom nav a {min-height:38px}
+ #cierre .footer-bottom .social-link svg {width:20px}
+ #cierre .sign-area{margin-top:18px}
+}
+#cierre.footer{display:flex;flex-direction:column;gap:0;align-items:stretch;padding-top:34px}
+#cierre.footer nav{justify-content:center}
+#cosmos-player .cos-fail a{color:inherit;text-decoration:underline}
+#cosmos-player video{background:#04101f}
+#cierre.footer .sign-area{margin-bottom:1rem}
