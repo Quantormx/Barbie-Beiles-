@@ -1,0 +1,46 @@
+/* Paleta editorial para las páginas interiores de Barbie Beiles */
+@font-face{font-family:Instrument;src:url('InstrumentSerif-Regular.woff') format('woff');font-display:swap}
+@font-face{font-family:Instrument;src:url('InstrumentSerif-Italic.woff') format('woff');font-display:swap;font-style:italic}
+:root{--paper:#fffcf5;--red:#d41e2b;--wine:#6c1b24;--purple:var(--red);--deep:var(--wine);--ink:#2a1819;--muted:#4f3836;--pale:#faeae4;--soft:#f8efe9;--line:#ebdbd3;--bb-purple:var(--red);--bb-purple-hover:var(--wine);--bb-purple-dark:var(--wine);--bb-purple-soft:var(--paper);--bb-purple-pale:var(--pale);--bb-purple-line:var(--line)}
+body{background:var(--paper)}
+.site-header,.header,.site-footer{background:var(--paper);color:var(--wine)}
+.site-header .header-inner{border-bottom:1px solid #6c1b2429}
+.site-header .brand,.site-footer .footer-top .brand,.header .brand{color:var(--red);font:400 clamp(32px,3.3vw,52px)/1 Instrument,Georgia,serif;letter-spacing:-.052em;white-space:nowrap}
+.site-header .cart-count{color:white;background:var(--wine);padding-top:2px;min-width:19px;height:19px;font-size:11px}
+.site-header .cart-word{display:none}
+.site-header .mobile-menu nav,.header .mobile-nav nav{background:var(--paper);color:var(--wine);border-bottom:1px solid var(--wine);box-shadow:0 18px 28px #6c1b241c}
+body .button:hover{background:var(--wine);color:white}
+body .button:disabled,body .button:disabled:hover{background:#f4ebe6;color:#734448}
+body .button-light:hover,.vip-section .button:hover{color:var(--wine);background:var(--pale)}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline-color:var(--red)}
+.catalog-intro{background:linear-gradient(180deg,var(--paper),white);color:var(--wine);padding-block:clamp(48px,5vw,80px)}
+.catalog-intro+.shell{padding-block:44px 78px}
+.catalog-intro .catalog-title,.page-title{font:400 clamp(55px,8vw,127px)/.87 Instrument,Georgia,serif;letter-spacing:-.045em;color:var(--red);overflow-wrap:anywhere}
+.catalog-intro .catalog-title span{font-style:italic;color:var(--wine)}
+.catalog-intro .lead{max-width:55em}
+.service-card{border-top-color:var(--line)}
+.product-hero,.product-hero>*,.story-intro>*,.detail-columns>*{min-width:0}
+.product-hero .product-title{color:var(--wine);font-size:clamp(2rem,4.1vw,4.1rem);line-height:1.07;overflow-wrap:anywhere}
+.product-card h2,.product-details h2,.detail-band h2,.product-closing h2,.faq h2{color:var(--wine);overflow-wrap:anywhere;text-wrap:balance}
+.product-hero .catalog-art.cover,.product-card .catalog-art.cover{aspect-ratio:1/1;width:100%;height:auto;padding:0;background:#f5eee7;border-radius:0}
+.catalog-art.cover img{display:block;width:100%;height:100%;object-fit:contain;transition:transform .65s}
+.product-card a:hover .cover img{transform:scale(1.026)}
+.product-card h2{font-size:clamp(1.2rem,1.8vw,1.75rem)}
+.product-card .card-actions{flex-wrap:wrap}
+.product-card .description{color:var(--muted)}
+.detail-band,.product-closing,.service-section{background:#f7eee8}
+.vip-section,.philosophy{background:var(--wine);color:var(--paper)}
+.vip-section .eyebrow,.vip-section p:not(.eyebrow),.philosophy .brand,.philosophy .eyebrow,.philosophy h2,.philosophy p{color:var(--paper)}
+.philosophy img,.event-hero img{filter:grayscale(1)}
+.cart-item{grid-template-columns:minmax(0,1fr) auto}
+.cart-item-name{overflow-wrap:anywhere}
+.cos-real.cos-detail{background:var(--paper);--cos-soft:var(--wine);--cos-accent:var(--red);color:var(--wine)}
+.cos-real.cos-detail h1{color:var(--wine);font-size:clamp(42px,7vw,96px);letter-spacing:-.03em}
+.cos-real.cos-detail .cos-cta{background:var(--wine);color:white}
+.cos-real.cos-detail .cos-cta:hover{background:var(--red)}
+.cos-real.cos-detail .cos-view img{background:var(--paper);box-shadow:0 12px 30px #4c101815}
+@media(max-width:1050px){.site-header .brand{font-size:34px}.site-header .header-inner{gap:12px}.product-hero .catalog-art.cover{align-self:start}}
+@media(max-width:720px){.site-header .brand,.header .brand{font-size:29px}.site-header .header-inner{min-height:65px;gap:6px}.site-header .mobile-menu summary{font-size:.8rem}
+.catalog-grid{row-gap:46px}.product-card h2{font-size:1.46rem}.product-hero .product-title{font-size:clamp(26px,7.25vw,41px)}.catalog-intro .catalog-title,.page-title{font-size:clamp(39px,12.7vw,75px)}.breadcrumb{flex-wrap:wrap}
+.product-hero .catalog-art.cover{max-width:460px;margin:auto}.product-card .catalog-art.cover{max-width:490px;margin:auto}}
+@media(prefers-reduced-motion:reduce){.catalog-art.cover img{transition:none;transform:none!important}}
