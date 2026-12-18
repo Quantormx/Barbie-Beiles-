@@ -77,7 +77,10 @@ if (query.get('servicio')) {
 }
 direct.href = directURL.href;
 frame.height = frame.clientWidth <= 270 ? '1450' : frame.clientWidth <= 576 ? '1310' : '960';
-frame.dataset.tallySrc = frameURL.href;
+// The widget appends the page query. Only inject a missing default here.
+const widgetURL = new URL(frame.dataset.tallySrc);
+if (!query.has('origen')) widgetURL.searchParams.set('origen', 'barbiebeiles.com');
+frame.dataset.tallySrc = widgetURL.href;
 window.addEventListener('message', e => {
   if (e.origin !== frameURL.origin || e.source !== frame.contentWindow) return;
   let data = e.data;
@@ -88,8 +91,9 @@ window.addEventListener('message', e => {
   if (Number.isFinite(size) && size > 80 && size < 5000) frame.height = String(Math.ceil(size));
 });
 document.addEventListener('DOMContentLoaded', () => {
-  if (!frame.hasAttribute('src')) window.Tally?.loadEmbeds?.();
-  if (!frame.hasAttribute('src')) frame.src = frameURL.href;
+  if (frame.hasAttribute('src')) return;
+  if (window.Tally?.loadEmbeds) window.Tally.loadEmbeds();
+  else frame.src = frameURL.href;
 });
 </script>
 </body>
