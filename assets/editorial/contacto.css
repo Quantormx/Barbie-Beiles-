@@ -44,7 +44,7 @@ h1{position:relative;z-index:2;font-size:clamp(110px,12.65vw,220px);line-height:
 .paper{background:var(--cream);padding:clamp(78px,8.7vw,158px) 26px}
 .paper:before{transform:rotate(-32deg);filter:blur(16px);background:linear-gradient(90deg,#692b1d26 15%,transparent 15.5% 24%,#5729081f 24% 25.7%,transparent 26% 69%,#58200818 69.6% 71.4%,transparent 72% 80%,#6740212b 81%)}
 .card{width:min(100%,890px);margin:auto;background:linear-gradient(116deg,#d9202e,#ca192a);border-radius:12px;padding:clamp(32px,4vw,66px);color:var(--cream);box-shadow:1px 3px 3px #5e0b1d21,8px 12px 22px -6px #5606173b,38px 44px 72px -32px #48041238}
-.form-frame{border:0;display:block;width:100%;height:915px;background:transparent}
+.form-frame{border:0;display:block;width:100%;background:transparent}
 .contact-context{margin-bottom:24px;overflow-wrap:anywhere}
 .contact-context:empty{display:none}
 .help{text-align:center;color:var(--wine);font-size:13px;margin:24px 0 0;text-wrap:balance}
@@ -98,7 +98,7 @@ dialog::backdrop{background:#29000cb0}.drawer nav{display:grid;gap:16px;font:400
 .hero p{font-size:14px;max-width:31em;padding:0 5px;margin-top:26px;line-height:1.54}.jump{font-size:11px;margin-top:13px}.sun{filter:blur(7px);inset:-29% -61%}
 .intro{padding:54px 20px 56px}.pair{display:flex;flex-direction:column;width:100%;left:0;gap:37px}.portrait{width:min(67vw,330px);margin-left:5vw;aspect-ratio:.824}.bow{width:47%;left:-20%}
 .intro article{text-align:center}.intro h2{font-size:clamp(42px,12.7vw,65px)}.intro p{margin:17px auto;max-width:390px;font-size:14px;text-wrap:balance;line-height:1.6}.mail{font-size:12px}
-.paper{padding:52px 17px 57px}.card{padding:30px 19px 34px;border-radius:9px;max-width:540px}.form-frame{height:1190px}
+.paper{padding:52px 17px 57px}.card{padding:30px 19px 34px;border-radius:9px;max-width:540px}
 footer{padding:32px 5% 32px}footer nav:first-child{display:grid;grid-template-columns:auto auto;justify-content:space-between;font-size:11px;gap:20px 10px}footer .small{font-size:10px;gap:16px;margin-top:24px;padding-top:22px}.wordmark{margin-top:.32em}
 }
 @media(prefers-reduced-motion:reduce){:root{scroll-behavior:auto}*{transition:none!important}}

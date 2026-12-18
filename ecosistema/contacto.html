@@ -15,7 +15,6 @@
 <link rel="preload" href="/assets/editorial/InstrumentSerif-Regular.woff" as="font" type="font/woff" crossorigin>
 <link rel="stylesheet" href="/assets/editorial/contacto.css">
 <script defer src="/ecosistema/web.js"></script>
-<script defer src="/ecosistema/landing-v3.js"></script>
 <script defer src="/ecosistema/store.js"></script>
 <script defer src="https://tally.so/widgets/embed.js"></script>
 </head>
@@ -40,7 +39,7 @@
 <section class="paper" id="solicitud" aria-label="Solicitud de contacto">
 <div class="card">
 <p class="contact-context" data-contact-context></p>
-<iframe class="form-frame" data-contact-form data-tally-src="https://tally.so/embed/e56GEQ?alignLeft=1&hideTitle=1&transparentBackground=1&dynamicHeight=1" title="Solicitudes y experiencias de Barbie Beiles" loading="eager"></iframe>
+<iframe class="form-frame" data-contact-form data-tally-src="https://tally.so/embed/e56GEQ?alignLeft=1&hideTitle=1&transparentBackground=1&dynamicHeight=1" title="Solicitudes y experiencias de Barbie Beiles" loading="eager" width="100%" height="960"></iframe>
 </div>
 <p class="help">Si no ves el formulario, <a data-form-fallback href="https://tally.so/r/e56GEQ" target="_blank" rel="noopener">ábrelo aquí</a>.</p>
 </section>
@@ -57,6 +56,40 @@ const panel = document.getElementById('drawer');
 document.querySelectorAll('.menu').forEach(btn => btn.addEventListener('click', () => panel.showModal()));
 panel.addEventListener('click', e => {
   if (e.target.closest('.close, a') || (e.target === panel && e.clientX > panel.getBoundingClientRect().right)) panel.close();
+});
+
+// Prepare the hidden fields before Tally initializes its responsive embed.
+const frame = document.querySelector('[data-contact-form]');
+const direct = document.querySelector('[data-form-fallback]');
+const frameURL = new URL(frame.dataset.tallySrc);
+const directURL = new URL(direct.href);
+const query = new URLSearchParams(location.search);
+for (const key of ['servicio','producto','origen','utm_source','utm_medium','utm_campaign']) {
+  const value = query.get(key) || (key === 'origen' ? 'barbiebeiles.com' : '');
+  if (value) {
+    frameURL.searchParams.set(key, value.slice(0,300));
+    directURL.searchParams.set(key, value.slice(0,300));
+  }
+}
+if (query.get('servicio')) {
+  const context = [query.get('servicio'), query.get('producto')].filter(Boolean);
+  document.querySelector('[data-contact-context]').textContent = 'Tu interés: ' + context.map(s => s.slice(0,200)).join(' · ');
+}
+direct.href = directURL.href;
+frame.height = frame.clientWidth <= 270 ? '1450' : frame.clientWidth <= 576 ? '1310' : '960';
+frame.dataset.tallySrc = frameURL.href;
+window.addEventListener('message', e => {
+  if (e.origin !== frameURL.origin || e.source !== frame.contentWindow) return;
+  let data = e.data;
+  if (typeof data === 'string') {
+    try { data = JSON.parse(data); } catch { return; }
+  }
+  const size = Number(data?.payload?.height ?? data?.height);
+  if (Number.isFinite(size) && size > 80 && size < 5000) frame.height = String(Math.ceil(size));
+});
+document.addEventListener('DOMContentLoaded', () => {
+  if (!frame.hasAttribute('src')) window.Tally?.loadEmbeds?.();
+  if (!frame.hasAttribute('src')) frame.src = frameURL.href;
 });
 </script>
 </body>
