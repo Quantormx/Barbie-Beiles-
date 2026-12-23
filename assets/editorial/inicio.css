@@ -383,16 +383,12 @@ html{scrollbar-gutter:stable}
 }
 
 .editorial .site-header .brand,.editorial .rail .vertical {
- display:inline-flex; align-items:center; gap:.1em; line-height:1;
-}
-.editorial .site-header .brand em,.editorial .rail .vertical i {
- display:block; font:inherit; font-style:normal; transform:none;
+ display:inline-flex; align-items:center; line-height:1; letter-spacing:.02em;
 }
 .editorial .ink-name {display:block; width:2.37em; height:auto; max-width:none}
 .editorial .rail .vertical {
  justify-content:center; writing-mode:horizontal-tb; transform:rotate(-90deg); width:max-content;
 }
-.editorial .rail .ink-name {width:2.3em;filter:brightness(0) invert(1)}
 .editorial #home-title .display em {
  display:block; font:inherit; font-style:normal; line-height:1; transform:none;rotate:none;
  position:relative;width:4.28em;max-width:100%;height:1.16em;margin:0 0 .06em -.135em;white-space:normal;
