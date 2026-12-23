@@ -1,3 +1,4 @@
+@import url('/assets/editorial/ink-consistente.css');
 /* Barbie Beiles · Inicio */
 :root{--purple:#d41e2b;--deep:#6c1b24;--ink:#2a1819;--muted:#4f3836;--pale:#f3ecdc;--soft:#fffcf5;--line:#ebdbd3}
 a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible{outline:3px solid #dc4851}
