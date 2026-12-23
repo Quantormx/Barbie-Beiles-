@@ -445,3 +445,13 @@ html{scrollbar-gutter:stable}
 @media(max-width:760px) {
   #podcast #podcast-title {margin:15px auto 22px;width:90%;max-width:415px}
 }
+
+.editorial .manifesto{max-width:1180px;display:grid;grid-template-columns:41% 1fr;gap:0 8%;align-items:center;padding-block:clamp(64px,7vw,112px);border-bottom:1px solid #6c1b2433}
+.editorial .manifesto .copy p{font-size:1rem;line-height:1.76;color:var(--muted);text-wrap:balance}
+.editorial main .manifesto h2{font-size:clamp(36px,4vw,65px)!important;color:var(--red)}
+@media(max-width:1050px){.editorial .manifesto{gap:0 5%}}
+@media(max-width:800px){
+ .editorial .manifesto{grid-template-columns:1fr;justify-items:center;gap:24px;text-align:center;padding-block:56px}
+ .editorial main .manifesto h2{font-size:clamp(38px,9vw,59px)!important;max-width:10em}
+ .editorial .manifesto .copy{max-width:34rem}
+}
