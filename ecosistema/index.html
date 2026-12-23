@@ -242,4 +242,18 @@
  <video controls playsinline preload="none" aria-label="La primera luz. Tráiler de COSMOS." width="1080" height="1920" data-poster="/assets/editorial/cosmos-trailer.webp"></video>
  <p class="cos-fail" hidden>El video no se pudo cargar. <a href="/assets/editorial/cosmos-la-primera-luz.mp4">Abrir el tráiler</a></p>
 </dialog>
-</body></html>
+<script>
+if (/^\/testimonios\/?$/.test(window.location.pathname)) {
+  const testimonials = document.getElementById('testimonios');
+  let movedByReader = false;
+  const noteReader = () => { movedByReader = true; };
+  ['wheel','touchstart','pointerdown','keydown'].forEach(type => addEventListener(type,noteReader,{once:true,passive:true}));
+  history.scrollRestoration = 'manual';
+  const showTestimonials = () => {
+    if (testimonials && !movedByReader) testimonials.scrollIntoView({block:'start',behavior:'instant'});
+  };
+  requestAnimationFrame(showTestimonials);
+  addEventListener('load',showTestimonials,{once:true});
+  document.fonts?.ready.then(showTestimonials);
+}
+</script></body></html>

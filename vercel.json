@@ -28,6 +28,10 @@
       "dest": "/ecosistema/privacidad.html"
     },
     {
+      "src": "/testimonios/?",
+      "dest": "/ecosistema/index.html"
+    },
+    {
       "src": "/",
       "dest": "/ecosistema/index.html"
     },
