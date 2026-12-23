@@ -569,12 +569,15 @@ html{scrollbar-gutter:stable}
   overflow:hidden;
   display:flex;
   align-items:center;
-  min-height:22cqi;
+  min-height:0;
+  padding-block:clamp(8px,1.15cqi,18px);
+  box-sizing:border-box;
   text-align:center;
 }
 .editorial #work-title {
   flex:none;
   width:100%;
+  margin:0;
   font:400 9.05cqi/.95 Instrument,Georgia,serif!important;
   color:var(--paper);
   letter-spacing:-.037em;
@@ -665,7 +668,7 @@ html{scrollbar-gutter:stable}
 }
 @media(max-width:800px) {
  .work-with::before {height:92cqi;background-size:cover,266% auto;background-position:center,86% 100%}
- .work-heading {min-height:34cqi}
+ .work-heading {min-height:0;padding-block:clamp(7px,1.6cqi,12px)}
  .editorial #work-title {font-size:12.25cqi!important;line-height:.94!important}
  .editorial #work-title.is-moving {font-size:15.4cqi!important}
  #work-title:not(.is-moving) br {display:initial}
