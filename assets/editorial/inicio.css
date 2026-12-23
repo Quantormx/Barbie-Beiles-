@@ -437,26 +437,77 @@ html{scrollbar-gutter:stable}
   #podcast #podcast-title {margin:15px auto 22px;width:90%;max-width:415px}
 }
 
-.editorial .manifesto{max-width:1180px;display:grid;grid-template-columns:41% 1fr;gap:0 8%;align-items:center;padding-block:clamp(64px,7vw,112px);border-bottom:1px solid #6c1b2433}
-.editorial .manifesto .copy p{
- font-family:Instrument,Georgia,serif!important;
- font-weight:400;font-size:clamp(1.75rem,2.95vw,2.75rem);
- line-height:1.11;letter-spacing:-.022em;color:var(--muted);text-wrap:balance
+/* Manifiesto */
+.editorial .manifesto {
+  container-type:inline-size;
+  background:var(--red);
+  color:var(--paper);
+  text-align:center;
 }
-.editorial .manifesto .copy p+p{
- font-size:clamp(1.375rem,1.95vw,1.8125rem);line-height:1.22;letter-spacing:-.01em;
- margin-top:clamp(18px,1.7vw,26px)
+.manifesto-inner {
+  padding:clamp(76px,13.38cqi,186px) 0 clamp(76px,12cqi,174px);
+  max-width:1600px;
+  margin-inline:auto;
 }
-@media(max-width:800px){
- .editorial .manifesto .copy p{font-size:clamp(1.75rem,7.7vw,2.375rem)}
- .editorial .manifesto .copy p+p{font-size:clamp(1.375rem,5.55vw,1.625rem)}
+.editorial .manifesto-kicker {
+  font:700 clamp(12px,1.31cqi,19px)/1.2 var(--label)!important;
+  letter-spacing:.036em;
+  text-transform:uppercase;
+  margin:0;
 }
-.editorial main .manifesto h2{font-size:clamp(36px,4vw,65px)!important;color:var(--red)}
-@media(max-width:1050px){.editorial .manifesto{gap:0 5%}}
-@media(max-width:800px){
- .editorial .manifesto{grid-template-columns:1fr;justify-items:center;gap:24px;text-align:center;padding-block:56px}
- .editorial main .manifesto h2{font-size:clamp(38px,9vw,59px)!important;max-width:10em}
- .editorial .manifesto .copy{max-width:34rem}
+.editorial #manifiesto-titulo {
+  font:400 min(7.46cqi,119px)/.922 Instrument,Georgia,serif!important;
+  color:inherit;
+  text-transform:uppercase;
+  text-wrap:initial;
+  letter-spacing:-.032em;
+  margin:.513em 0 .56em;
+}
+.manifesto-row {display:block}
+.manifesto-row:nth-child(2) {margin-top:.09em;letter-spacing:-.048em;transform:scaleX(.965)}
+.manifesto-row br {display:none}
+.manifesto-ink {
+  display:inline-block;
+  position:relative;
+  width:4.2em;
+  vertical-align:baseline;
+  text-transform:none;
+}
+.manifesto-ink span {
+  position:absolute;
+  width:1px;
+  height:1px;
+  overflow:hidden;
+  clip-path:inset(50%);
+}
+.manifesto-ink svg {
+  position:absolute;
+  width:100%;
+  height:auto;
+  bottom:-.132em;
+  left:0;
+  transform:rotate(-1.25deg) scaleY(1.1);
+}
+.editorial .manifesto-signoff {
+  font:400 min(3.39cqi,52px)/.96 Instrument,Georgia,serif!important;
+  letter-spacing:-.015em;
+  color:inherit;
+  margin:0;
+}
+@media(min-width:1100px) {
+  /* Mantén visible la última línea al entrar por #manifiesto en pantallas panorámicas. */
+  .manifesto-inner {
+    padding-top:clamp(54px,calc(100svh - var(--b) - min(40.5cqi,644px) - 2rem),min(13.38cqi,186px));
+  }
+}
+@media(max-width:700px) {
+  .manifesto-inner {padding-block:clamp(64px,16cqi,88px)}
+  .editorial .manifesto-kicker {font-size:clamp(10px,2.88cqi,14px)!important;letter-spacing:.035em}
+  .editorial #manifiesto-titulo {font-size:10.55cqi!important;line-height:1.055!important;margin-block:.8em}
+  .manifesto-row,.manifesto-row:nth-child(2) {display:contents;letter-spacing:inherit;transform:none}
+  .manifesto-row br {display:initial}
+  .manifesto-ink {width:3.98em}
+  .editorial .manifesto-signoff {font-size:clamp(20px,5.85cqi,31px)!important;line-height:1.07!important}
 }
 
 /* Presentación de Barbie */
