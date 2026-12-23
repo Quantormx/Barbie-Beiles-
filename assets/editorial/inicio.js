@@ -52,10 +52,22 @@
 
 (()=>{
 const $=s=>document.querySelector(s), body=document.body, tape=$('.track'), pause=$('#pause'), drawer=$('#drawer'), media=matchMedia('(prefers-reduced-motion: reduce)');
+const workTitle = $('#work-title');
+function syncWorkSpeed() {
+  if (!workTitle.classList.contains('is-moving') || !tape.offsetWidth) return;
+  // Las dos pistas recorren la mitad de su ancho por vuelta. El título avanza a un cuarto de la velocidad superior.
+  const seconds = parseFloat(getComputedStyle(tape).animationDuration);
+  const cycle = 4 * seconds * workTitle.offsetWidth / tape.offsetWidth;
+  workTitle.style.setProperty('--work-cycle', cycle + 's');
+}
+const measure = new ResizeObserver(syncWorkSpeed);
+measure.observe(tape);
+measure.observe(workTitle);
 function running(stopped) {
+ workTitle.classList.toggle('is-moving', !stopped);
  tape.style.animationPlayState=stopped?'paused':'running';
  pause.setAttribute('aria-pressed',String(stopped));
- pause.setAttribute('aria-label',stopped?'Reanudar afirmaciones':'Pausar afirmaciones');
+ pause.setAttribute('aria-label',stopped?'Reanudar textos en movimiento':'Pausar textos en movimiento');
  pause.querySelector('path').setAttribute('d',stopped?'M7 4v16l13-8z':'M7 5h3v14H7zm7 0h3v14h-3z');
 }
 running(media.matches);media.addEventListener('change',e=>running(e.matches));

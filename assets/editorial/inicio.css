@@ -596,25 +596,31 @@ html{scrollbar-gutter:stable}
   background:linear-gradient(180deg,#16030872 0%,#19060a35 36%,#21080d 100%),
     url('/ecosistema/portada-v2/assets/editorial.webp') 93% 100% / 186% auto no-repeat;
 }
-.work-heading {position:relative;padding:4.5cqi 0 9cqi;text-align:center}
+.work-heading {
+  overflow:hidden;
+  display:flex;
+  align-items:center;
+  min-height:22cqi;
+  text-align:center;
+}
 .editorial #work-title {
+  flex:none;
+  width:100%;
   font:400 9.05cqi/.95 Instrument,Georgia,serif!important;
   color:var(--paper);
   letter-spacing:-.037em;
   white-space:nowrap;
   text-transform:uppercase;
-  text-wrap:nowrap;
 }
-.work-glass {
-  position:absolute;
-  width:10.25cqi;
-  left:29%;
-  bottom:1.05cqi;
-  z-index:1;
-  transform:rotate(136deg);
-  filter:drop-shadow(1px -4px 3px #20000966);
-  pointer-events:none;
+#work-title br,#work-title [aria-hidden] {display:none}
+.editorial #work-title.is-moving {
+  display:flex;
+  width:max-content;
+  font-size:11.1cqi!important;
+  animation:affirm var(--work-cycle,150s) linear infinite;
+  animation-delay:calc(var(--work-cycle,150s) * -.3);
 }
+#work-title.is-moving > span {display:block;flex:none;padding-right:.5em}
 .work-folder {
   --tab-size:clamp(46px,3.9cqi,64px);
   --pink:#fce0ed;
@@ -691,10 +697,10 @@ html{scrollbar-gutter:stable}
 }
 @media(max-width:800px) {
  .work-with::before {height:92cqi;background-size:cover,266% auto;background-position:center,86% 100%}
- .work-heading {padding:10cqi 0 7.5cqi}
+ .work-heading {min-height:34cqi}
  .editorial #work-title {font-size:12.25cqi!important;line-height:.94!important}
- #work-title span {display:block}
- .work-glass {left:73%;width:16cqi;bottom:2.8cqi}
+ .editorial #work-title.is-moving {font-size:15.4cqi!important}
+ #work-title:not(.is-moving) br {display:initial}
  .work-folder {width:94%;--tab-size:clamp(54px,8.5cqi,62px)}
  .work-tabs {min-height:calc(var(--tab-size) + 10px)}
  .work-tabs a {padding:4px 3px 2px;font-size:clamp(9px,2.5cqi,13px);letter-spacing:0;line-height:1.2}
