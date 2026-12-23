@@ -76,3 +76,66 @@ modal.addEventListener('keydown',e=>{if(e.key==='ArrowLeft')set(pos-1);if(e.key=
 modal.addEventListener('touchstart',e=>{touch=e.touches.length===1?e.touches[0]:null},{passive:true});
 modal.addEventListener('touchend',e=>{if(!touch)return;const dx=e.changedTouches[0].clientX-touch.clientX,dy=e.changedTouches[0].clientY-touch.clientY;if(Math.abs(dx)>Math.max(48,Math.abs(dy)))set(pos+(dx<0?1:-1));touch=null},{passive:true});
 })();
+
+/* Formas de trabajar conmigo. Sin JavaScript, los enlaces apuntan a las cuatro secciones. */
+(() => {
+  const folder = document.querySelector('.work-folder');
+  if (!folder) return;
+  const list = folder.querySelector('.work-tabs');
+  const tabs = [...list.querySelectorAll('a')];
+  const panels = tabs.map(tab => document.getElementById(tab.hash.slice(1)));
+  if (!tabs.length || panels.some(panel => !panel)) return;
+
+  function select(index, interact = false) {
+    tabs.forEach((tab, i) => {
+      const on = i === index;
+      tab.setAttribute('aria-selected', String(on));
+      tab.tabIndex = on ? 0 : -1;
+      panels[i].hidden = !on;
+    });
+    if (!interact) return;
+    const tab = tabs[index];
+    tab.focus({preventScroll: true});
+    if (location.hash !== tab.hash) history.replaceState(history.state, '', tab.hash);
+    const rect = list.getBoundingClientRect();
+    if (rect.bottom > innerHeight * .6 || rect.top < 0) {
+      list.scrollIntoView({block:'start', behavior:matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth'});
+    }
+  }
+
+  list.setAttribute('role', 'tablist');
+  tabs.forEach((tab, index) => {
+    tab.setAttribute('role', 'tab');
+    tab.setAttribute('aria-controls', panels[index].id);
+    panels[index].setAttribute('role', 'tabpanel');
+    panels[index].setAttribute('aria-labelledby', tab.id);
+    panels[index].tabIndex = 0;
+    tab.addEventListener('click', event => {
+      if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+      event.preventDefault();
+      select(index, true);
+    });
+    tab.addEventListener('keydown', event => {
+      const routes = {
+        ArrowRight: (index + 1) % tabs.length,
+        ArrowLeft: (index + tabs.length - 1) % tabs.length,
+        Home: 0, End: tabs.length - 1, ' ': index
+      };
+      if (!Object.hasOwn(routes, event.key)) return;
+      event.preventDefault();
+      select(routes[event.key], true);
+    });
+  });
+
+  function followHash(initial) {
+    const index = tabs.findIndex(tab => tab.hash === location.hash);
+    if (index !== -1) {
+      select(index);
+      if (!initial) list.scrollIntoView({block:'start'});
+    } else if (initial || location.hash === '#trabajar-conmigo') {
+      select(tabs.findIndex(tab => tab.hasAttribute('data-default')));
+    }
+  }
+  followHash(true);
+  window.addEventListener('hashchange', () => followHash(false));
+})();
