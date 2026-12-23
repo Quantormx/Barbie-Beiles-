@@ -390,12 +390,16 @@ html{scrollbar-gutter:stable}
  justify-content:center; writing-mode:horizontal-tb; transform:rotate(-90deg); width:max-content;
 }
 .editorial #home-title .display em {
- display:block; font:inherit; font-style:normal; line-height:1; transform:none;rotate:none;
- position:relative;width:4.28em;max-width:100%;height:1.16em;margin:0 0 .06em -.135em;white-space:normal;
+ display:block; position:relative; font:inherit; line-height:1; transform:none;
+ width:3.65em; max-width:100%; height:1.71em; margin:0 0 0 .6em;
 }
-.editorial #home-title .ink-line{display:block;position:absolute;top:-.085em;width:100%;height:1.48em;max-width:none}
+.editorial #home-title .ink-line {
+ display:block; position:absolute; top:.07em; left:0; width:100%; height:auto;
+ transform:rotate(-22deg); transform-origin:center;
+}
 @media(max-width:640px){
- .editorial #home-title .display em{width:4.53em;margin:.08em auto .14em}
+ .editorial #home-title .display em{margin-inline:auto; height:1.78em}
+ .editorial #home-title .ink-line{top:.14em}
 }
 
 /* CEO del UNIVERSO · original portraits, separate lettering. */
