@@ -809,3 +809,14 @@ html{scrollbar-gutter:stable}
 .coach-bio ul{margin-bottom:1em}
 .coach-bio li+li{margin-top:.35em}
 @media(max-width:800px){.coach-bio .coach-greeting{letter-spacing:.015em}.coach-bio ul{margin-bottom:1em}}
+
+/* Portada: pieza vertical original, sin estirar ni ocultar rostro y teléfono. */
+@media(min-width:641px){
+  .editorial .home-hero .film-stage--phone .film-scene{inset:0 0 0 auto;width:55%;}
+  .film-stage--phone #hero-film{object-position:50% 0%;filter:none;}
+  .film-stage--phone .film-scene::after{background:linear-gradient(90deg,var(--paper) 0%,rgba(255,252,245,.90) 4%,rgba(255,252,245,.32) 13%,rgba(255,252,245,0) 23%);}
+}
+@media(max-width:640px){
+  .film-stage--phone #hero-film{object-position:50% 0%;filter:none;}
+  .film-stage--phone .film-scene{height:clamp(288px,116vw,540px);}
+}
