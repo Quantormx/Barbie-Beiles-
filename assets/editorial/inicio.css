@@ -846,6 +846,6 @@ html{scrollbar-gutter:stable}
 }
 
 /* Sesión editorial propia: encuadres de las fotografías aprobadas. */
-.coach-crop img[src*="bb-editorial-coach-2312"]{position:absolute;inset:0;width:100%;height:100%;max-width:100%;object-fit:cover;object-position:50% 55%;filter:none;}
-#vip-day .vip-polaroid-main img[src*="bb-editorial-vip-2312"]{object-position:50% 28%;filter:none;}
+.coach-crop img[src*="bb-editorial-coach-2312"]{position:absolute;inset:0;width:100%;height:100%;max-width:100%;object-fit:cover;object-position:50% 35%;filter:none;}
+#vip-day .vip-polaroid-main img[src*="bb-editorial-vip-2312"]{object-position:50% 10%;filter:none;}
 .editorial .collab-photo-placeholder img[src*="bb-editorial-collab-2312"]{object-position:50% 63%;filter:none;}
