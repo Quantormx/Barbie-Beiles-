@@ -103,3 +103,6 @@ dialog::backdrop{background:#29000cb0}.drawer nav{display:grid;gap:16px;font:400
 footer{padding:32px 5% 32px}footer nav:first-child{display:grid;grid-template-columns:auto auto;justify-content:space-between;font-size:11px;gap:20px 10px}footer .small{font-size:10px;gap:16px;margin-top:24px;padding-top:22px}.wordmark{margin-top:.32em}
 }
 @media(prefers-reduced-motion:reduce){:root{scroll-behavior:auto}*{transition:none!important}}
+
+/* Navigation wordmark: same upright serif as the homepage. */
+.rail .logo,.top .logo{font-family:Instrument,Georgia,serif;font-style:normal;font-weight:400;letter-spacing:.015em;text-transform:uppercase}
