@@ -55,3 +55,6 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline-color:var(--r
 @media(max-width:380px){
  .site-header .brand,.header .brand{font-size:clamp(23px,7.5vw,29px)}
 }
+
+/* Brand wordmarks are always one uppercase upright serif, including the interior page footers. */
+.site-header .brand,.site-footer .footer-top .brand,.header .brand{font-family:Instrument,Georgia,serif;font-style:normal;font-weight:400;text-transform:uppercase}

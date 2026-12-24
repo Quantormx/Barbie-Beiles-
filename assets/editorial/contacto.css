@@ -106,3 +106,6 @@ footer{padding:32px 5% 32px}footer nav:first-child{display:grid;grid-template-co
 
 /* Navigation wordmark: same upright serif as the homepage. */
 .rail .logo,.top .logo{font-family:Instrument,Georgia,serif;font-style:normal;font-weight:400;letter-spacing:.015em;text-transform:uppercase}
+
+/* Keep the full signature within the footer container. */
+.signature .wordmark{font-family:Instrument,Georgia,serif;font-size:20cqi;font-style:normal;font-weight:400;text-transform:uppercase}

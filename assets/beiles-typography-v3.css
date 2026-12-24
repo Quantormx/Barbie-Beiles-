@@ -32,3 +32,7 @@ body strong,body b{font-weight:700}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto!important}}
 
 @media(max-width:720px){.live-teaser{grid-template-columns:minmax(0,1fr)}.live-teaser .copy{min-width:0}.live-teaser h2{font-size:clamp(1.85rem,7.6vw,2.6rem);line-height:1.15}.live-teaser img{min-width:0}}
+
+/* Barbie Beiles brand name: identical upright Instrument Serif to the main website wordmark. */
+@font-face{font-family:BBBrandSerif;src:url("/assets/editorial/InstrumentSerif-Regular.woff") format("woff");font-style:normal;font-weight:400;font-display:swap}
+body .bb-brand-name{font-family:BBBrandSerif,Georgia,serif!important;font-style:normal!important;font-weight:400!important;text-transform:uppercase!important;letter-spacing:-.025em}

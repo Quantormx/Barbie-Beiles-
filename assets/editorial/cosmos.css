@@ -114,3 +114,6 @@ body:has(#cosmos-player[open]){overflow:hidden}
 #cosmos-player .cos-fail a{color:inherit;text-decoration:underline}
 #cosmos-player video{background:#04101f}
 #cierre.footer .sign-area{margin-bottom:1rem}
+
+/* The full uppercase wordmark replaces the mixed script signature in the closure. */
+#cierre .sign-area .brand{font-family:Instrument,Georgia,serif;font-size:20cqi;font-style:normal;font-weight:400;text-transform:uppercase}
