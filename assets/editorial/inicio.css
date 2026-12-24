@@ -812,9 +812,9 @@ html{scrollbar-gutter:stable}
 
 /* Portada: pieza vertical original, sin estirar ni ocultar rostro y teléfono. */
 @media(min-width:641px){
-  .editorial .home-hero .film-stage--phone .film-scene{inset:0 0 0 auto;width:55%;}
+  .editorial .home-hero .film-stage--phone .film-scene{inset:0 0 0 auto;width:53%;}
   .film-stage--phone #hero-film{object-position:50% 0%;filter:none;}
-  .film-stage--phone .film-scene::after{background:linear-gradient(90deg,var(--paper) 0%,rgba(255,252,245,.90) 4%,rgba(255,252,245,.32) 13%,rgba(255,252,245,0) 23%);}
+  .film-stage--phone .film-scene::after{background:linear-gradient(90deg,var(--paper) 0%,rgba(255,252,245,.80) 4%,rgba(255,252,245,.22) 10%,rgba(255,252,245,0) 16%);}
 }
 @media(max-width:640px){
   .film-stage--phone #hero-film{object-position:50% 0%;filter:none;}
