@@ -26,6 +26,30 @@
  .exp-cover-copy .exp-text{font-size:15px;line-height:1.48;margin-bottom:20px}
  .exp-cover-copy .exp-cta{min-height:48px}
 }
+
+/* Experiencias — slides 15–18, editorial cards. */
+.exp-encounters{position:relative;isolation:isolate;padding:clamp(44px,5.5vw,82px) clamp(16px,4.7vw,80px) clamp(56px,6.5vw,104px);background:#e5dad1;background-image:linear-gradient(110deg,rgba(236,225,217,.76),rgba(228,218,210,.90)),url('/assets/editorial/experiencias-portada-film-2912.webp');background-size:cover;background-position:center;background-attachment:fixed;}
+.exp-encounters-inner{max-width:1200px;margin-inline:auto}
+.exp-encounters-intro{margin:0 0 28px;text-align:center;color:#6c1b24}
+.exp-encounters-intro .eyebrow{font-family:'Josefin Sans',Arial,sans-serif!important;font-size:12px;color:#6c1b24;text-transform:uppercase;letter-spacing:.14em;margin:0 0 9px}
+.exp-encounters-intro h2{font:400 clamp(37px,4.5vw,70px)/.95 Instrument,Georgia,serif!important;letter-spacing:-.025em;color:#d41e2b}
+.exp-card-list{display:grid;gap:clamp(22px,3.1vw,42px)}
+.exp-card{--card-bg:#d41e2b;--card-ink:#fffcf5;--card-btn:#fffcf5;--card-btn-ink:#a91d28;--card-shadow:#801924;display:grid;grid-template-columns:minmax(0, .98fr) minmax(0, 1.02fr);gap:clamp(28px,3.7vw,62px);padding:clamp(15px,1.7vw,24px);border-radius:9px;background:var(--card-bg);color:var(--card-ink);overflow:hidden}
+.exp-card--pink{--card-bg:#fedfed;--card-ink:#b51e2b;--card-btn:#d41e2b;--card-btn-ink:#fffcf5;--card-shadow:#841a24}
+.exp-card--cream{--card-bg:#fffcf5;--card-ink:#b51e2b;--card-btn:#d41e2b;--card-btn-ink:#fffcf5;--card-shadow:#841a24}
+.exp-card-image{border-radius:7px;overflow:hidden;min-height:300px;aspect-ratio:4/3;position:relative;align-self:stretch}
+.exp-card-image img{display:block;position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center}
+.exp-card-content{min-width:0;display:flex;flex-direction:column;justify-content:center;padding:clamp(12px,1.4vw,22px) clamp(14px,2vw,32px) clamp(13px,1.4vw,22px) 0;gap:13px;text-align:left}
+.exp-card-content p{font-size:clamp(13px,1.05vw,16px);line-height:1.55;margin:0;color:var(--card-ink);letter-spacing:0}
+.exp-card-content .exp-card-tagline{font-weight:700;line-height:1.38}
+.exp-card-content .exp-card-category{margin:0 0 -3px;min-height:33px;display:flex;align-items:center}
+.exp-card-category img{display:block;width:auto;height:clamp(30px,3.2vw,45px);max-width:100%;object-fit:contain;object-position:left center}
+.exp-encounters .exp-sr{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.exp-card-content h3{font:400 clamp(29px,3.15vw,49px)/.99 Instrument,Georgia,serif!important;text-transform:uppercase;letter-spacing:-.018em;margin:0;color:var(--card-ink)!important;text-wrap:balance}
+.exp-card-content .exp-card-cta{display:inline-flex;align-items:center;justify-content:center;align-self:flex-start;min-height:43px;padding:12px clamp(18px,2.3vw,32px);border-radius:999px;background:var(--card-btn);color:var(--card-btn-ink);font:700 12px/1.22 'Josefin Sans',Arial,sans-serif!important;letter-spacing:.045em;text-transform:uppercase;text-decoration:none;text-align:center;box-shadow:0 3px 0 var(--card-shadow);margin-top:9px;transition:transform .18s,box-shadow .18s;max-width:100%}
+.exp-card-content .exp-card-cta:hover,.exp-card-content .exp-card-cta:focus-visible{transform:translateY(-2px);box-shadow:0 5px 0 var(--card-shadow);outline:2px solid currentColor;outline-offset:3px}
+@media(max-width:800px){.exp-encounters{background-attachment:scroll;background-position:center top;padding:38px 16px 48px}.exp-card{grid-template-columns:1fr;gap:0;padding:12px}.exp-card-image{min-height:0;width:100%;aspect-ratio:4/3}.exp-card-content{padding:19px 13px 24px;gap:12px}.exp-card-content h3{font-size:clamp(32px,7.9vw,46px)}.exp-card-content p{font-size:14px;line-height:1.52}.exp-card-category img{height:34px}.exp-card-content .exp-card-cta{min-height:48px;margin-top:7px}.exp-encounters-intro{margin-bottom:23px}}
+@media(prefers-reduced-motion:reduce){.exp-card-content .exp-card-cta{transition:none}}
 </style></head><body><a class="skip" href="#bb-content">Saltar al contenido</a><header class="site-header"><div class="header-inner"><nav class="header-nav" aria-label="Navegación principal"><a href="/universo-delulu">UNIVERSO DELULU</a><a href="/sobre-barbara">SOBRE MÍ</a></nav><a class="brand" href="/" aria-label="Barbie Beiles, inicio">BARBIE BEILES</a><nav class="header-nav" aria-label="Experiencias y podcast"><a href="/experiencias">EXPERIENCIAS</a><a href="/#podcast">PODCAST</a><a href="/cosmos-app">COSMOS</a><button class="cart-toggle " data-cart-open aria-label="Abrir carrito"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M5 7h14l1 14H4L5 7Z"/><path d="M8 8V6a4 4 0 0 1 8 0v2"/></svg><span class="cart-word">CARRITO</span><span class="cart-count" data-cart-count>0</span></button></nav><button class="cart-toggle header-mobile-cart" data-cart-open aria-label="Abrir carrito"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M5 7h14l1 14H4L5 7Z"/><path d="M8 8V6a4 4 0 0 1 8 0v2"/></svg><span class="cart-word">CARRITO</span><span class="cart-count" data-cart-count>0</span></button><details class="mobile-menu"><summary>MENÚ</summary><nav aria-label="Navegación móvil"><a href="/universo-delulu">UNIVERSO DELULU</a><a href="/sobre-barbara">SOBRE MÍ</a><a href="/theguidemethod">THE GUIDE METHOD</a><a href="/experiencias">EXPERIENCIAS</a><a href="/#podcast">PODCAST</a><a href="/cosmos-app">COSMOS</a><a href="/contacto">CONTACTO</a></nav></details></div></header><main id="bb-content"><section class="exp-cover" aria-labelledby="experiences-title">
  <div class="exp-cover-panel">
   <img class="exp-cover-photo" src="/assets/editorial/experiencias-portada-film-2912.webp" alt="Barbie Beiles, en un retrato editorial con teléfono" width="1920" height="1081" fetchpriority="high">
@@ -38,43 +62,68 @@
   </div>
  </div>
 </section>
-<section class="shell section" aria-labelledby="encounters-title">
-  <p class="eyebrow">Próximos encuentros</p>
-  <h2 class="statement" id="encounters-title">Elige lo que quieres vivir.</h2>
-  <div class="event-list">
-    <article class="event-card">
-      <div class="event-meta"><span>Lista de interés abierta</span><span>Liderazgo y decisiones</span></div>
-      <div class="event-copy">
-        <h3>The Identity Experience</h3>
-        <p>Elige un reto real de liderazgo, reconoce el patrón detrás de tu respuesta y ensaya una conversación que tienes pendiente. Con ponencias y The Belief Boardroom.</p>
-        <a class="text-link" href="/contacto?servicio=The%20Identity%20Experience">Quiero enterarme de la próxima edición</a>
-      </div>
-    </article>
-    <article class="event-card">
-      <div class="event-meta"><span>Lista de interés abierta</span><span>Meditación, journaling y conversación</span></div>
-      <div class="event-copy">
-        <h3>Manifest &amp; Matcha</h3>
-        <p>Comparte qué estás creando mientras tomamos matcha. Con meditación, journaling y conversación en parejas, exploras cómo vivir desde el final y eliges un detalle que puedes practicar hoy.</p>
-        <a class="text-link" href="/contacto?servicio=Manifest%20%26%20Matcha">Quiero enterarme de la próxima edición</a>
-      </div>
-    </article>
-    <article class="event-card">
-      <div class="event-meta"><span>Lista de interés abierta</span><span>Breathwork, yoga y movimiento</span></div>
-      <div class="event-copy">
-        <h3>Become Her — Day Immersion</h3>
-        <p>Un retiro urbano con breathwork como práctica central, yoga, movimiento y meditación para explorar tu energía femenina desde el cuerpo.</p>
-        <a class="text-link" href="/contacto?servicio=Become%20Her%20%E2%80%94%20Day%20Immersion">Quiero enterarme de la próxima edición</a>
-      </div>
-    </article>
-    <article class="event-card">
-      <div class="event-meta"><span>Lista de interés abierta</span><span>Visión, hábitos y acción</span></div>
-      <div class="event-copy">
-        <h3>The Vision Board Party</h3>
-        <p>En un grupo íntimo de 30 personas diseñas tu tablero de visión y conectas las imágenes que elegiste con hábitos, acciones y revisiones a 30, 60 y 90 días.</p>
-        <a class="text-link" href="/contacto?servicio=The%20Vision%20Board%20Party">Quiero enterarme de la próxima edición</a>
-      </div>
-    </article>
+<section class="exp-encounters" aria-labelledby="encounters-title">
+ <div class="exp-encounters-inner">
+  <div class="exp-encounters-intro">
+   <p class="eyebrow">Próximos encuentros</p>
+   <h2 id="encounters-title">Elige lo que quieres vivir.</h2>
   </div>
+  <div class="exp-card-list">
+   <article class="exp-card exp-card--red" id="identity-experience" aria-labelledby="identity-experience-title">
+    <div class="exp-card-image">
+     <img src="/assets/editorial/exp-identity-experience-2912.webp" alt="Fotografía editorial: accesorios rojos de moda junto a una piscina de mosaico turquesa" width="1200" height="900" loading="lazy" decoding="async">
+    </div>
+    <div class="exp-card-content">
+     <p class="exp-card-category"><span class="exp-sr">Mentalidad &amp; liderazgo</span><img src="/assets/editorial/exp-identity-experience-label-2912.webp" alt="" aria-hidden="true" width="2157" height="289"></p>
+     <h3 id="identity-experience-title">The Identity Experience</h3>
+     <p class="exp-card-tagline">El siguiente nivel de tu negocio comienza con la mujer que lo lidera.</p>
+       <p>Un taller inmersivo para transformar las creencias que influyen en tu manera de vender, cobrar, delegar y liderar. A través de coaching grupal, ejercicios de identidad y situaciones reales, entrenaremos la seguridad para tomar decisiones más ambiciosas.</p>
+       <p>Te llevas un mapa de tus patrones y un plan de acción personalizado.</p>
+     <a class="exp-card-cta" href="/contacto?servicio=The%20Identity%20Experience">Añadirme a la lista de espera</a>
+    </div>
+   </article>
+   <article class="exp-card exp-card--pink" id="manifest-matcha" aria-labelledby="manifest-matcha-title">
+    <div class="exp-card-image">
+     <img src="/assets/editorial/exp-manifest-matcha-2912.webp" alt="Fotografía editorial de un teléfono rojo y un vaso de matcha" width="1200" height="900" loading="lazy" decoding="async">
+    </div>
+    <div class="exp-card-content">
+     <p class="exp-card-category"><span class="exp-sr">Manifestación &amp; energía femenina</span><img src="/assets/editorial/exp-manifest-matcha-label-2912.webp" alt="" aria-hidden="true" width="2988" height="292"></p>
+     <h3 id="manifest-matcha-title">Manifest &amp; Matcha</h3>
+     <p class="exp-card-tagline">Matcha, manifestación y mujeres que piensan en grande.</p>
+       <p>Una mañana para conectar con otras emprendedoras, compartir tus ambiciones y aprender a manifestar desde la identidad de la mujer que quieres ser.</p>
+       <p>Entre matcha, meditación, visualización y journaling, diseñarás una práctica de manifestación que podrás incorporar a tu vida diaria.</p>
+     <a class="exp-card-cta" href="/contacto?servicio=Manifest%20%26%20Matcha">Añadirme a la lista de espera</a>
+    </div>
+   </article>
+   <article class="exp-card exp-card--cream" id="become-her" aria-labelledby="become-her-title">
+    <div class="exp-card-image">
+     <img src="/assets/editorial/exp-become-her-2912.webp" alt="Fotografía editorial de accesorios rojos y una esterilla de yoga en un estudio luminoso" width="1200" height="900" loading="lazy" decoding="async">
+    </div>
+    <div class="exp-card-content">
+     <p class="exp-card-category"><span class="exp-sr">Cuerpo, mente &amp; energía</span><img src="/assets/editorial/exp-become-her-label-2912.webp" alt="" aria-hidden="true" width="2152" height="289"></p>
+     <h3 id="become-her-title">Become Her — Day Immersion</h3>
+     <p class="exp-card-tagline">Ya la visualizaste. Ahora ven a conocerla en persona.</p>
+       <p>Un retiro urbano de un día para salir del piloto automático, soltar tensiones y reconectar contigo y con todo lo que deseas crear.</p>
+       <p>Una experiencia que integra yoga, breathwork, movimiento consciente, meditación y visualización para explorar tu nueva identidad desde el cuerpo, la mente y la energía.</p>
+     <a class="exp-card-cta" href="/contacto?servicio=Become%20Her%20%E2%80%94%20Day%20Immersion">Añadirme a la lista de espera</a>
+    </div>
+   </article>
+   <article class="exp-card exp-card--red" id="vision-board-party" aria-labelledby="vision-board-party-title">
+    <div class="exp-card-image">
+     <img src="/assets/editorial/exp-vision-board-party-2912.webp" alt="Fotografía editorial de materiales para un tablero de visión y accesorios rojos" width="1200" height="900" loading="lazy" decoding="async">
+    </div>
+    <div class="exp-card-content">
+     <p class="exp-card-category"><span class="exp-sr">Visión &amp; estrategia</span><img src="/assets/editorial/exp-vision-board-party-label-2912.webp" alt="" aria-hidden="true" width="1643" height="298"></p>
+     <h3 id="vision-board-party-title">The Vision Board Party</h3>
+     <p class="exp-card-tagline">De Pinterest a la vida real.</p>
+       <p>Una experiencia creativa para darle claridad, intención y dirección a tus próximos 90 días.</p>
+       <p>Crearemos tu vision board mientras trabajamos las creencias, hábitos y decisiones que necesitas desarrollar para acercarte a esa realidad que estás visualizando.</p>
+       <p>Te llevas tu tablero terminado y un plan de acción de 90 días. También disponible en formato para equipos.</p>
+     <a class="exp-card-cta" href="/contacto?servicio=The%20Vision%20Board%20Party">Añadirme a la lista de espera</a>
+    </div>
+   </article>
+  </div>
+ </div>
 </section>
 <section class="section vip-section" aria-labelledby="vip-title">
   <div class="shell split">
