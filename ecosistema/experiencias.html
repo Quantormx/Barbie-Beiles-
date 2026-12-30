@@ -54,7 +54,7 @@
 /* Experiencias — VIP Day y experiencias a medida; sólo estos dos bloques. */
 .exp-vip-final{background:#fedfed;color:#6c1b24;padding:clamp(45px,6vw,100px) clamp(20px,8vw,135px) 0;overflow:hidden;isolation:isolate;scroll-margin-top:95px}
 .exp-vip-inner{max-width:1170px;margin:auto}
-.exp-vip-headline{font:400 clamp(36px,5.25vw,82px)/.91 Instrument,Georgia,serif!important;letter-spacing:-.026em;text-transform:uppercase;color:#d41e2b!important;margin:0 0 clamp(26px,4vw,64px);max-width:15em;text-wrap:balance}
+.exp-vip-headline{font:400 clamp(36px,5.25vw,82px)/.91 Instrument,Georgia,serif!important;letter-spacing:-.026em;text-transform:uppercase;color:#d41e2b!important;margin:0 0 clamp(16px,2.4vw,34px);max-width:15em;text-wrap:balance}
 .exp-vip-headline span{display:block}
 .exp-vip-grid{display:grid;grid-template-columns:minmax(0,.7fr) minmax(0,1.3fr);align-items:center;gap:clamp(28px,5vw,84px);max-width:1000px;margin:0 auto clamp(24px,3.1vw,48px)}
 .exp-vip-photo{margin:0;width:100%;max-width:330px;justify-self:end;overflow:hidden;aspect-ratio:4/5;background:#e5c5b7}
@@ -67,7 +67,7 @@
 .exp-vip-final .exp-final-cta,.exp-private-final .exp-final-cta{display:inline-flex;min-height:46px;align-items:center;justify-content:center;padding:13px clamp(19px,2.5vw,37px);font:700 12px/1.23 'Josefin Sans',Arial,sans-serif!important;letter-spacing:.045em;text-transform:uppercase;text-decoration:none;text-align:center;border-radius:999px;max-width:100%;transition:transform .2s;white-space:normal}
 .exp-vip-final .exp-final-cta{background:#d41e2b;color:#fffcf5!important;box-shadow:0 3px 0 #851a24}
 .exp-vip-final .exp-final-cta:hover,.exp-final-cta:focus-visible{outline:2px solid currentColor;outline-offset:3px;transform:translateY(-2px)}
-.exp-vip-wordmark{font:400 clamp(110px,23vw,340px)/.78 Instrument,Georgia,serif!important;letter-spacing:-.046em;color:#d41e2b!important;text-align:center;white-space:nowrap;margin:0 -.02em;padding:0 0 .045em;text-transform:uppercase}
+.exp-vip-wordmark{font:400 clamp(110px,23vw,340px)/.78 Instrument,Georgia,serif!important;letter-spacing:-.046em;color:#d41e2b!important;text-align:center;white-space:nowrap;margin:0 -.02em clamp(28px,4vw,58px);padding:0 0 .045em;text-transform:uppercase}
 .exp-private-final{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);background:#6c1b24;color:#fffcf5;min-height:clamp(510px,48vw,780px);isolation:isolate;scroll-margin-top:95px}
 .exp-private-photo{position:relative;min-height:100%;overflow:hidden;margin:0;background:#b58e75}
 .exp-private-photo img{position:absolute;inset:0;display:block;width:100%;height:100%;object-fit:cover;object-position:center 46%}
@@ -81,7 +81,7 @@
 .exp-private-content .exp-private-note{color:#fedfed!important;font-size:12px;line-height:1.5;font-style:italic;margin:0}
 @media(max-width:800px){
  .exp-vip-final{padding:43px 23px 0}
- .exp-vip-headline{font-size:clamp(34px,8.3vw,58px);margin-bottom:28px;max-width:15em}
+ .exp-vip-headline{font-size:clamp(34px,8.3vw,58px);margin-bottom:18px;max-width:15em}
  .exp-vip-grid{grid-template-columns:1fr;gap:24px;margin-bottom:24px}
  .exp-vip-photo{justify-self:start;max-width:320px;width:min(100%,320px);aspect-ratio:4/5}
  .exp-vip-copy p{font-size:15px;line-height:1.56}
@@ -172,6 +172,7 @@
 <section class="exp-vip-final" aria-labelledby="vip-title" id="vip-day">
   <div class="exp-vip-inner">
     <p class="exp-vip-headline"><span>BIG DREAMS. VIP ENERGY. BOLD MOVES.</span><span>YOUR NEXT LEVEL AWAITS.</span></p>
+    <h2 class="exp-vip-wordmark" id="vip-title">VIP DAY</h2>
     <div class="exp-vip-grid">
       <figure class="exp-vip-photo">
         <img src="/assets/editorial/bb-editorial-vip-2312.webp" alt="Barbie Beiles en un retrato editorial de sastrería negra" loading="lazy" decoding="async">
@@ -185,7 +186,6 @@
         <a class="exp-final-cta" href="/contacto?servicio=VIP%20Day">Solicitar mi VIP Day</a>
       </div>
     </div>
-    <h2 class="exp-vip-wordmark" id="vip-title">VIP DAY</h2>
   </div>
 </section>
 <section class="exp-private-final" aria-labelledby="private-title" id="experiencia-personalizada">
